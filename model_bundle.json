@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T20:12:46.813840+00:00",
+  "generated_at": "2026-12-18T11:34:31.462713+00:00",
   "horizon": [
     16,
     17,
@@ -6952,7 +6952,7 @@
             151
           ],
           "floor": 0.0,
-          "mean": 1.462,
+          "mean": 1.416,
           "opponent_id": 1,
           "opponent_ids": [
             1
@@ -6961,7 +6961,7 @@
           "was_home": false
         },
         "17": {
-          "ceiling": 5.0,
+          "ceiling": 4.0,
           "event": 17,
           "expected_minutes": 34.076,
           "fixture_count": 1,
@@ -6970,7 +6970,7 @@
             168
           ],
           "floor": 0.0,
-          "mean": 1.676,
+          "mean": 1.684,
           "opponent_id": 18,
           "opponent_ids": [
             18
@@ -6988,7 +6988,7 @@
             178
           ],
           "floor": 0.0,
-          "mean": 1.66,
+          "mean": 1.664,
           "opponent_id": 20,
           "opponent_ids": [
             20
@@ -7006,7 +7006,7 @@
             184
           ],
           "floor": 0.0,
-          "mean": 1.55,
+          "mean": 1.462,
           "opponent_id": 5,
           "opponent_ids": [
             5
@@ -7024,7 +7024,7 @@
             198
           ],
           "floor": 0.0,
-          "mean": 1.606,
+          "mean": 1.694,
           "opponent_id": 17,
           "opponent_ids": [
             17
@@ -12083,7 +12083,7 @@
         }
       },
       "position": "MID",
-      "price": 62,
+      "price": 61,
       "team_id": 8,
       "web_name": "Sarr"
     },
@@ -17545,7 +17545,7 @@
             154
           ],
           "floor": 1.0,
-          "mean": 3.054,
+          "mean": 3.066,
           "opponent_id": 5,
           "opponent_ids": [
             5
@@ -18436,7 +18436,7 @@
             154
           ],
           "floor": 0.0,
-          "mean": 2.144,
+          "mean": 2.152,
           "opponent_id": 5,
           "opponent_ids": [
             5
@@ -19147,7 +19147,7 @@
             166
           ],
           "floor": 0.0,
-          "mean": 0.018,
+          "mean": 0.03,
           "opponent_id": 14,
           "opponent_ids": [
             14
@@ -19165,7 +19165,7 @@
             176
           ],
           "floor": 0.0,
-          "mean": 0.034,
+          "mean": 0.05,
           "opponent_id": 13,
           "opponent_ids": [
             13
@@ -19183,7 +19183,7 @@
             190
           ],
           "floor": 0.0,
-          "mean": 0.032,
+          "mean": 0.012,
           "opponent_id": 20,
           "opponent_ids": [
             20
@@ -19201,7 +19201,7 @@
             199
           ],
           "floor": 0.0,
-          "mean": 0.034,
+          "mean": 0.022,
           "opponent_id": 18,
           "opponent_ids": [
             18
@@ -19228,7 +19228,7 @@
             158
           ],
           "floor": 0.0,
-          "mean": 0.072,
+          "mean": 0.046,
           "opponent_id": 15,
           "opponent_ids": [
             15
@@ -19246,7 +19246,7 @@
             166
           ],
           "floor": 0.0,
-          "mean": 0.038,
+          "mean": 0.064,
           "opponent_id": 14,
           "opponent_ids": [
             14
@@ -19264,7 +19264,7 @@
             176
           ],
           "floor": 0.0,
-          "mean": 0.084,
+          "mean": 0.038,
           "opponent_id": 13,
           "opponent_ids": [
             13
@@ -19282,7 +19282,7 @@
             190
           ],
           "floor": 0.0,
-          "mean": 0.05,
+          "mean": 0.03,
           "opponent_id": 20,
           "opponent_ids": [
             20
@@ -19300,7 +19300,7 @@
             199
           ],
           "floor": 0.0,
-          "mean": 0.032,
+          "mean": 0.078,
           "opponent_id": 18,
           "opponent_ids": [
             18
@@ -19525,7 +19525,7 @@
             158
           ],
           "floor": 0.0,
-          "mean": 2.488,
+          "mean": 2.676,
           "opponent_id": 15,
           "opponent_ids": [
             15
@@ -19543,7 +19543,7 @@
             166
           ],
           "floor": 0.0,
-          "mean": 3.162,
+          "mean": 3.142,
           "opponent_id": 14,
           "opponent_ids": [
             14
@@ -19561,7 +19561,7 @@
             176
           ],
           "floor": 0.0,
-          "mean": 3.366,
+          "mean": 3.472,
           "opponent_id": 13,
           "opponent_ids": [
             13
@@ -19579,7 +19579,7 @@
             190
           ],
           "floor": 0.0,
-          "mean": 3.024,
+          "mean": 3.198,
           "opponent_id": 20,
           "opponent_ids": [
             20
@@ -19597,7 +19597,7 @@
             199
           ],
           "floor": 0.0,
-          "mean": 2.984,
+          "mean": 3.0,
           "opponent_id": 18,
           "opponent_ids": [
             18
@@ -19624,7 +19624,7 @@
             158
           ],
           "floor": 0.0,
-          "mean": 0.072,
+          "mean": 0.088,
           "opponent_id": 15,
           "opponent_ids": [
             15
@@ -19642,7 +19642,7 @@
             166
           ],
           "floor": 0.0,
-          "mean": 0.132,
+          "mean": 0.096,
           "opponent_id": 14,
           "opponent_ids": [
             14
@@ -19660,7 +19660,7 @@
             176
           ],
           "floor": 0.0,
-          "mean": 0.124,
+          "mean": 0.09,
           "opponent_id": 13,
           "opponent_ids": [
             13
@@ -19678,7 +19678,7 @@
             190
           ],
           "floor": 0.0,
-          "mean": 0.076,
+          "mean": 0.08,
           "opponent_id": 20,
           "opponent_ids": [
             20
@@ -19696,7 +19696,7 @@
             199
           ],
           "floor": 0.0,
-          "mean": 0.108,
+          "mean": 0.118,
           "opponent_id": 18,
           "opponent_ids": [
             18
@@ -19723,7 +19723,7 @@
             158
           ],
           "floor": 0.0,
-          "mean": 2.678,
+          "mean": 2.74,
           "opponent_id": 15,
           "opponent_ids": [
             15
@@ -19740,8 +19740,8 @@
           "fixture_ids": [
             166
           ],
-          "floor": 1.0,
-          "mean": 3.476,
+          "floor": 0.0,
+          "mean": 3.438,
           "opponent_id": 14,
           "opponent_ids": [
             14
@@ -19759,7 +19759,7 @@
             176
           ],
           "floor": 1.0,
-          "mean": 3.896,
+          "mean": 4.21,
           "opponent_id": 13,
           "opponent_ids": [
             13
@@ -19776,8 +19776,8 @@
           "fixture_ids": [
             190
           ],
-          "floor": 0.0,
-          "mean": 3.38,
+          "floor": 1.0,
+          "mean": 3.336,
           "opponent_id": 20,
           "opponent_ids": [
             20
@@ -19786,7 +19786,7 @@
           "was_home": false
         },
         "20": {
-          "ceiling": 7.0,
+          "ceiling": 8.0,
           "event": 20,
           "expected_minutes": 79.045,
           "fixture_count": 1,
@@ -19795,7 +19795,7 @@
             199
           ],
           "floor": 0.0,
-          "mean": 3.334,
+          "mean": 3.188,
           "opponent_id": 18,
           "opponent_ids": [
             18
@@ -19921,7 +19921,7 @@
             158
           ],
           "floor": 0.0,
-          "mean": 1.934,
+          "mean": 1.878,
           "opponent_id": 15,
           "opponent_ids": [
             15
@@ -19939,7 +19939,7 @@
             166
           ],
           "floor": 0.0,
-          "mean": 2.294,
+          "mean": 2.428,
           "opponent_id": 14,
           "opponent_ids": [
             14
@@ -19948,7 +19948,7 @@
           "was_home": true
         },
         "18": {
-          "ceiling": 6.0,
+          "ceiling": 7.0,
           "event": 18,
           "expected_minutes": 68.74,
           "fixture_count": 1,
@@ -19957,7 +19957,7 @@
             176
           ],
           "floor": 0.0,
-          "mean": 2.978,
+          "mean": 3.04,
           "opponent_id": 13,
           "opponent_ids": [
             13
@@ -19975,7 +19975,7 @@
             190
           ],
           "floor": 0.0,
-          "mean": 2.366,
+          "mean": 2.318,
           "opponent_id": 20,
           "opponent_ids": [
             20
@@ -19993,7 +19993,7 @@
             199
           ],
           "floor": 0.0,
-          "mean": 2.372,
+          "mean": 2.104,
           "opponent_id": 18,
           "opponent_ids": [
             18
@@ -20110,93 +20110,93 @@
       "effective_ownership": null,
       "gameweeks": {
         "16": {
-          "ceiling": 5.0,
+          "ceiling": 0.0,
           "event": 16,
-          "expected_minutes": 53.622,
+          "expected_minutes": 0.0,
           "fixture_count": 1,
           "fixture_id": 158,
           "fixture_ids": [
             158
           ],
           "floor": 0.0,
-          "mean": 1.582,
+          "mean": 0.0,
           "opponent_id": 15,
           "opponent_ids": [
             15
           ],
-          "start_probability": 0.639,
+          "start_probability": 0.0,
           "was_home": false
         },
         "17": {
-          "ceiling": 6.0,
+          "ceiling": 0.0,
           "event": 17,
-          "expected_minutes": 53.622,
+          "expected_minutes": 0.0,
           "fixture_count": 1,
           "fixture_id": 166,
           "fixture_ids": [
             166
           ],
           "floor": 0.0,
-          "mean": 1.938,
+          "mean": 0.0,
           "opponent_id": 14,
           "opponent_ids": [
             14
           ],
-          "start_probability": 0.639,
+          "start_probability": 0.0,
           "was_home": true
         },
         "18": {
-          "ceiling": 6.0,
+          "ceiling": 0.0,
           "event": 18,
-          "expected_minutes": 53.622,
+          "expected_minutes": 0.0,
           "fixture_count": 1,
           "fixture_id": 176,
           "fixture_ids": [
             176
           ],
           "floor": 0.0,
-          "mean": 2.382,
+          "mean": 0.0,
           "opponent_id": 13,
           "opponent_ids": [
             13
           ],
-          "start_probability": 0.639,
+          "start_probability": 0.0,
           "was_home": true
         },
         "19": {
-          "ceiling": 6.0,
+          "ceiling": 0.0,
           "event": 19,
-          "expected_minutes": 53.622,
+          "expected_minutes": 0.0,
           "fixture_count": 1,
           "fixture_id": 190,
           "fixture_ids": [
             190
           ],
           "floor": 0.0,
-          "mean": 1.978,
+          "mean": 0.0,
           "opponent_id": 20,
           "opponent_ids": [
             20
           ],
-          "start_probability": 0.639,
+          "start_probability": 0.0,
           "was_home": false
         },
         "20": {
-          "ceiling": 6.0,
+          "ceiling": 0.0,
           "event": 20,
-          "expected_minutes": 53.622,
+          "expected_minutes": 0.0,
           "fixture_count": 1,
           "fixture_id": 199,
           "fixture_ids": [
             199
           ],
           "floor": 0.0,
-          "mean": 1.838,
+          "mean": 0.0,
           "opponent_id": 18,
           "opponent_ids": [
             18
           ],
-          "start_probability": 0.639,
+          "start_probability": 0.0,
           "was_home": false
         }
       },
@@ -20317,7 +20317,7 @@
             158
           ],
           "floor": 0.0,
-          "mean": 0.078,
+          "mean": 0.068,
           "opponent_id": 15,
           "opponent_ids": [
             15
@@ -20335,7 +20335,7 @@
             166
           ],
           "floor": 0.0,
-          "mean": 0.104,
+          "mean": 0.088,
           "opponent_id": 14,
           "opponent_ids": [
             14
@@ -20353,7 +20353,7 @@
             176
           ],
           "floor": 0.0,
-          "mean": 0.146,
+          "mean": 0.07,
           "opponent_id": 13,
           "opponent_ids": [
             13
@@ -20371,7 +20371,7 @@
             190
           ],
           "floor": 0.0,
-          "mean": 0.144,
+          "mean": 0.11,
           "opponent_id": 20,
           "opponent_ids": [
             20
@@ -20389,7 +20389,7 @@
             199
           ],
           "floor": 0.0,
-          "mean": 0.038,
+          "mean": 0.172,
           "opponent_id": 18,
           "opponent_ids": [
             18
@@ -20416,7 +20416,7 @@
             158
           ],
           "floor": 0.0,
-          "mean": 0.276,
+          "mean": 0.31,
           "opponent_id": 15,
           "opponent_ids": [
             15
@@ -20434,7 +20434,7 @@
             166
           ],
           "floor": 0.0,
-          "mean": 0.334,
+          "mean": 0.354,
           "opponent_id": 14,
           "opponent_ids": [
             14
@@ -20452,7 +20452,7 @@
             176
           ],
           "floor": 0.0,
-          "mean": 0.514,
+          "mean": 0.376,
           "opponent_id": 13,
           "opponent_ids": [
             13
@@ -20470,7 +20470,7 @@
             190
           ],
           "floor": 0.0,
-          "mean": 0.372,
+          "mean": 0.424,
           "opponent_id": 20,
           "opponent_ids": [
             20
@@ -20488,7 +20488,7 @@
             199
           ],
           "floor": 0.0,
-          "mean": 0.426,
+          "mean": 0.404,
           "opponent_id": 18,
           "opponent_ids": [
             18
@@ -20515,7 +20515,7 @@
             158
           ],
           "floor": 0.0,
-          "mean": 2.792,
+          "mean": 2.712,
           "opponent_id": 15,
           "opponent_ids": [
             15
@@ -20533,7 +20533,7 @@
             166
           ],
           "floor": 0.0,
-          "mean": 3.196,
+          "mean": 3.086,
           "opponent_id": 14,
           "opponent_ids": [
             14
@@ -20542,7 +20542,7 @@
           "was_home": true
         },
         "18": {
-          "ceiling": 8.0,
+          "ceiling": 9.0,
           "event": 18,
           "expected_minutes": 59.222,
           "fixture_count": 1,
@@ -20551,7 +20551,7 @@
             176
           ],
           "floor": 0.0,
-          "mean": 3.498,
+          "mean": 3.644,
           "opponent_id": 13,
           "opponent_ids": [
             13
@@ -20560,7 +20560,7 @@
           "was_home": true
         },
         "19": {
-          "ceiling": 8.0,
+          "ceiling": 7.0,
           "event": 19,
           "expected_minutes": 59.222,
           "fixture_count": 1,
@@ -20569,7 +20569,7 @@
             190
           ],
           "floor": 0.0,
-          "mean": 3.126,
+          "mean": 3.022,
           "opponent_id": 20,
           "opponent_ids": [
             20
@@ -20578,7 +20578,7 @@
           "was_home": false
         },
         "20": {
-          "ceiling": 8.0,
+          "ceiling": 7.0,
           "event": 20,
           "expected_minutes": 59.222,
           "fixture_count": 1,
@@ -20587,7 +20587,7 @@
             199
           ],
           "floor": 0.0,
-          "mean": 3.078,
+          "mean": 2.982,
           "opponent_id": 18,
           "opponent_ids": [
             18
@@ -20713,7 +20713,7 @@
             158
           ],
           "floor": 0.0,
-          "mean": 0.14,
+          "mean": 0.154,
           "opponent_id": 15,
           "opponent_ids": [
             15
@@ -20731,7 +20731,7 @@
             166
           ],
           "floor": 0.0,
-          "mean": 0.148,
+          "mean": 0.128,
           "opponent_id": 14,
           "opponent_ids": [
             14
@@ -20749,7 +20749,7 @@
             176
           ],
           "floor": 0.0,
-          "mean": 0.194,
+          "mean": 0.274,
           "opponent_id": 13,
           "opponent_ids": [
             13
@@ -20767,7 +20767,7 @@
             190
           ],
           "floor": 0.0,
-          "mean": 0.184,
+          "mean": 0.206,
           "opponent_id": 20,
           "opponent_ids": [
             20
@@ -20785,7 +20785,7 @@
             199
           ],
           "floor": 0.0,
-          "mean": 0.242,
+          "mean": 0.184,
           "opponent_id": 18,
           "opponent_ids": [
             18
@@ -20812,7 +20812,7 @@
             158
           ],
           "floor": 0.0,
-          "mean": 1.744,
+          "mean": 1.774,
           "opponent_id": 15,
           "opponent_ids": [
             15
@@ -20830,7 +20830,7 @@
             166
           ],
           "floor": 0.0,
-          "mean": 1.86,
+          "mean": 1.902,
           "opponent_id": 14,
           "opponent_ids": [
             14
@@ -20848,7 +20848,7 @@
             176
           ],
           "floor": 0.0,
-          "mean": 2.058,
+          "mean": 1.93,
           "opponent_id": 13,
           "opponent_ids": [
             13
@@ -20866,7 +20866,7 @@
             190
           ],
           "floor": 0.0,
-          "mean": 1.77,
+          "mean": 1.834,
           "opponent_id": 20,
           "opponent_ids": [
             20
@@ -20884,7 +20884,7 @@
             199
           ],
           "floor": 0.0,
-          "mean": 1.688,
+          "mean": 1.634,
           "opponent_id": 18,
           "opponent_ids": [
             18
@@ -21010,7 +21010,7 @@
             158
           ],
           "floor": 1.0,
-          "mean": 2.644,
+          "mean": 2.7,
           "opponent_id": 15,
           "opponent_ids": [
             15
@@ -21028,7 +21028,7 @@
             166
           ],
           "floor": 1.0,
-          "mean": 2.89,
+          "mean": 2.866,
           "opponent_id": 14,
           "opponent_ids": [
             14
@@ -21037,7 +21037,7 @@
           "was_home": true
         },
         "18": {
-          "ceiling": 6.0,
+          "ceiling": 5.0,
           "event": 18,
           "expected_minutes": 78.484,
           "fixture_count": 1,
@@ -21046,7 +21046,7 @@
             176
           ],
           "floor": 1.0,
-          "mean": 3.152,
+          "mean": 3.016,
           "opponent_id": 13,
           "opponent_ids": [
             13
@@ -21064,7 +21064,7 @@
             190
           ],
           "floor": 1.0,
-          "mean": 2.914,
+          "mean": 2.834,
           "opponent_id": 20,
           "opponent_ids": [
             20
@@ -21082,7 +21082,7 @@
             199
           ],
           "floor": 1.0,
-          "mean": 2.71,
+          "mean": 2.744,
           "opponent_id": 18,
           "opponent_ids": [
             18
@@ -21208,7 +21208,7 @@
             158
           ],
           "floor": 0.0,
-          "mean": 0.182,
+          "mean": 0.202,
           "opponent_id": 15,
           "opponent_ids": [
             15
@@ -21226,7 +21226,7 @@
             166
           ],
           "floor": 0.0,
-          "mean": 0.194,
+          "mean": 0.188,
           "opponent_id": 14,
           "opponent_ids": [
             14
@@ -21262,7 +21262,7 @@
             190
           ],
           "floor": 0.0,
-          "mean": 0.178,
+          "mean": 0.172,
           "opponent_id": 20,
           "opponent_ids": [
             20
@@ -21280,7 +21280,7 @@
             199
           ],
           "floor": 0.0,
-          "mean": 0.186,
+          "mean": 0.16,
           "opponent_id": 18,
           "opponent_ids": [
             18
@@ -21406,7 +21406,7 @@
             158
           ],
           "floor": 0.0,
-          "mean": 0.224,
+          "mean": 0.16,
           "opponent_id": 15,
           "opponent_ids": [
             15
@@ -21424,7 +21424,7 @@
             166
           ],
           "floor": 0.0,
-          "mean": 0.192,
+          "mean": 0.244,
           "opponent_id": 14,
           "opponent_ids": [
             14
@@ -21442,7 +21442,7 @@
             176
           ],
           "floor": 0.0,
-          "mean": 0.218,
+          "mean": 0.21,
           "opponent_id": 13,
           "opponent_ids": [
             13
@@ -21460,7 +21460,7 @@
             190
           ],
           "floor": 0.0,
-          "mean": 0.214,
+          "mean": 0.172,
           "opponent_id": 20,
           "opponent_ids": [
             20
@@ -21478,7 +21478,7 @@
             199
           ],
           "floor": 0.0,
-          "mean": 0.16,
+          "mean": 0.212,
           "opponent_id": 18,
           "opponent_ids": [
             18
@@ -21703,7 +21703,7 @@
             158
           ],
           "floor": 0.0,
-          "mean": 0.19,
+          "mean": 0.12,
           "opponent_id": 15,
           "opponent_ids": [
             15
@@ -21721,7 +21721,7 @@
             166
           ],
           "floor": 0.0,
-          "mean": 0.198,
+          "mean": 0.166,
           "opponent_id": 14,
           "opponent_ids": [
             14
@@ -21739,7 +21739,7 @@
             176
           ],
           "floor": 0.0,
-          "mean": 0.24,
+          "mean": 0.22,
           "opponent_id": 13,
           "opponent_ids": [
             13
@@ -21748,7 +21748,7 @@
           "was_home": true
         },
         "19": {
-          "ceiling": 1.0,
+          "ceiling": 0.0,
           "event": 19,
           "expected_minutes": 2.815,
           "fixture_count": 1,
@@ -21757,7 +21757,7 @@
             190
           ],
           "floor": 0.0,
-          "mean": 0.144,
+          "mean": 0.128,
           "opponent_id": 20,
           "opponent_ids": [
             20
@@ -21775,7 +21775,7 @@
             199
           ],
           "floor": 0.0,
-          "mean": 0.178,
+          "mean": 0.136,
           "opponent_id": 18,
           "opponent_ids": [
             18
@@ -22198,7 +22198,7 @@
             154
           ],
           "floor": 0.0,
-          "mean": 2.128,
+          "mean": 2.144,
           "opponent_id": 5,
           "opponent_ids": [
             5
@@ -22594,7 +22594,7 @@
             154
           ],
           "floor": 1.0,
-          "mean": 3.352,
+          "mean": 3.366,
           "opponent_id": 5,
           "opponent_ids": [
             5
@@ -22686,25 +22686,25 @@
         "16": {
           "ceiling": 8.0,
           "event": 16,
-          "expected_minutes": 78.819,
+          "expected_minutes": 78.712,
           "fixture_count": 1,
           "fixture_id": 154,
           "fixture_ids": [
             154
           ],
           "floor": 1.0,
-          "mean": 3.492,
+          "mean": 3.512,
           "opponent_id": 5,
           "opponent_ids": [
             5
           ],
-          "start_probability": 0.952,
+          "start_probability": 0.95,
           "was_home": false
         },
         "17": {
           "ceiling": 8.0,
           "event": 17,
-          "expected_minutes": 78.819,
+          "expected_minutes": 78.712,
           "fixture_count": 1,
           "fixture_id": 167,
           "fixture_ids": [
@@ -22716,13 +22716,13 @@
           "opponent_ids": [
             4
           ],
-          "start_probability": 0.952,
+          "start_probability": 0.95,
           "was_home": true
         },
         "18": {
           "ceiling": 7.0,
           "event": 18,
-          "expected_minutes": 78.819,
+          "expected_minutes": 78.712,
           "fixture_count": 1,
           "fixture_id": 177,
           "fixture_ids": [
@@ -22734,31 +22734,31 @@
           "opponent_ids": [
             6
           ],
-          "start_probability": 0.952,
+          "start_probability": 0.95,
           "was_home": true
         },
         "19": {
           "ceiling": 7.0,
           "event": 19,
-          "expected_minutes": 78.819,
+          "expected_minutes": 78.712,
           "fixture_count": 1,
           "fixture_id": 181,
           "fixture_ids": [
             181
           ],
           "floor": 0.0,
-          "mean": 2.996,
+          "mean": 2.994,
           "opponent_id": 1,
           "opponent_ids": [
             1
           ],
-          "start_probability": 0.952,
+          "start_probability": 0.95,
           "was_home": false
         },
         "20": {
           "ceiling": 9.0,
           "event": 20,
-          "expected_minutes": 78.819,
+          "expected_minutes": 78.712,
           "fixture_count": 1,
           "fixture_id": 196,
           "fixture_ids": [
@@ -22770,12 +22770,12 @@
           "opponent_ids": [
             7
           ],
-          "start_probability": 0.952,
+          "start_probability": 0.95,
           "was_home": true
         }
       },
       "position": "DEF",
-      "price": 40,
+      "price": 39,
       "team_id": 12,
       "web_name": "Davis"
     },
@@ -22792,7 +22792,7 @@
             154
           ],
           "floor": 0.0,
-          "mean": 1.316,
+          "mean": 1.326,
           "opponent_id": 5,
           "opponent_ids": [
             5
@@ -22846,7 +22846,7 @@
             181
           ],
           "floor": 0.0,
-          "mean": 1.264,
+          "mean": 1.26,
           "opponent_id": 1,
           "opponent_ids": [
             1
@@ -23539,7 +23539,7 @@
             181
           ],
           "floor": 0.0,
-          "mean": 0.24,
+          "mean": 0.238,
           "opponent_id": 1,
           "opponent_ids": [
             1
@@ -23782,7 +23782,7 @@
             154
           ],
           "floor": 0.0,
-          "mean": 2.368,
+          "mean": 2.364,
           "opponent_id": 5,
           "opponent_ids": [
             5
@@ -23836,7 +23836,7 @@
             181
           ],
           "floor": 0.0,
-          "mean": 2.31,
+          "mean": 2.314,
           "opponent_id": 1,
           "opponent_ids": [
             1
@@ -23881,7 +23881,7 @@
             154
           ],
           "floor": 1.0,
-          "mean": 3.044,
+          "mean": 3.046,
           "opponent_id": 5,
           "opponent_ids": [
             5
@@ -23935,7 +23935,7 @@
             181
           ],
           "floor": 0.0,
-          "mean": 2.838,
+          "mean": 2.842,
           "opponent_id": 1,
           "opponent_ids": [
             1
@@ -24079,7 +24079,7 @@
             154
           ],
           "floor": 0.0,
-          "mean": 1.008,
+          "mean": 1.01,
           "opponent_id": 5,
           "opponent_ids": [
             5
@@ -24133,7 +24133,7 @@
             181
           ],
           "floor": 0.0,
-          "mean": 1.094,
+          "mean": 1.09,
           "opponent_id": 1,
           "opponent_ids": [
             1
@@ -24376,7 +24376,7 @@
             154
           ],
           "floor": 0.0,
-          "mean": 0.512,
+          "mean": 0.51,
           "opponent_id": 5,
           "opponent_ids": [
             5
@@ -24529,7 +24529,7 @@
             181
           ],
           "floor": 0.0,
-          "mean": 0.58,
+          "mean": 0.588,
           "opponent_id": 1,
           "opponent_ids": [
             1
@@ -24727,7 +24727,7 @@
             181
           ],
           "floor": 0.0,
-          "mean": 0.55,
+          "mean": 0.564,
           "opponent_id": 1,
           "opponent_ids": [
             1
@@ -24871,7 +24871,7 @@
             151
           ],
           "floor": 0.0,
-          "mean": 0.07,
+          "mean": 0.038,
           "opponent_id": 1,
           "opponent_ids": [
             1
@@ -24889,7 +24889,7 @@
             168
           ],
           "floor": 0.0,
-          "mean": 0.056,
+          "mean": 0.076,
           "opponent_id": 18,
           "opponent_ids": [
             18
@@ -24907,7 +24907,7 @@
             178
           ],
           "floor": 0.0,
-          "mean": 0.078,
+          "mean": 0.036,
           "opponent_id": 20,
           "opponent_ids": [
             20
@@ -24925,7 +24925,7 @@
             184
           ],
           "floor": 0.0,
-          "mean": 0.036,
+          "mean": 0.046,
           "opponent_id": 5,
           "opponent_ids": [
             5
@@ -26545,7 +26545,7 @@
       "effective_ownership": null,
       "gameweeks": {
         "16": {
-          "ceiling": 2.0,
+          "ceiling": 1.0,
           "event": 16,
           "expected_minutes": 9.704,
           "fixture_count": 1,
@@ -26554,7 +26554,7 @@
             158
           ],
           "floor": 0.0,
-          "mean": 0.7,
+          "mean": 0.638,
           "opponent_id": 15,
           "opponent_ids": [
             15
@@ -26563,7 +26563,7 @@
           "was_home": false
         },
         "17": {
-          "ceiling": 2.0,
+          "ceiling": 1.0,
           "event": 17,
           "expected_minutes": 9.704,
           "fixture_count": 1,
@@ -26572,7 +26572,7 @@
             166
           ],
           "floor": 0.0,
-          "mean": 0.718,
+          "mean": 0.612,
           "opponent_id": 14,
           "opponent_ids": [
             14
@@ -26590,7 +26590,7 @@
             176
           ],
           "floor": 0.0,
-          "mean": 0.726,
+          "mean": 0.74,
           "opponent_id": 13,
           "opponent_ids": [
             13
@@ -26608,7 +26608,7 @@
             190
           ],
           "floor": 0.0,
-          "mean": 0.866,
+          "mean": 0.852,
           "opponent_id": 20,
           "opponent_ids": [
             20
@@ -26626,7 +26626,7 @@
             199
           ],
           "floor": 0.0,
-          "mean": 0.686,
+          "mean": 0.7,
           "opponent_id": 18,
           "opponent_ids": [
             18
@@ -34473,8 +34473,8 @@
           "fixture_ids": [
             151
           ],
-          "floor": 1.0,
-          "mean": 2.724,
+          "floor": 0.0,
+          "mean": 2.628,
           "opponent_id": 1,
           "opponent_ids": [
             1
@@ -34491,8 +34491,8 @@
           "fixture_ids": [
             168
           ],
-          "floor": 1.0,
-          "mean": 3.164,
+          "floor": 0.0,
+          "mean": 3.334,
           "opponent_id": 18,
           "opponent_ids": [
             18
@@ -34510,7 +34510,7 @@
             178
           ],
           "floor": 1.0,
-          "mean": 3.48,
+          "mean": 3.572,
           "opponent_id": 20,
           "opponent_ids": [
             20
@@ -34528,7 +34528,7 @@
             184
           ],
           "floor": 1.0,
-          "mean": 3.17,
+          "mean": 3.11,
           "opponent_id": 5,
           "opponent_ids": [
             5
@@ -34546,7 +34546,7 @@
             198
           ],
           "floor": 1.0,
-          "mean": 3.57,
+          "mean": 3.796,
           "opponent_id": 17,
           "opponent_ids": [
             17
@@ -34672,7 +34672,7 @@
             151
           ],
           "floor": 0.0,
-          "mean": 0.02,
+          "mean": 0.008,
           "opponent_id": 1,
           "opponent_ids": [
             1
@@ -34690,7 +34690,7 @@
             168
           ],
           "floor": 0.0,
-          "mean": 0.028,
+          "mean": 0.016,
           "opponent_id": 18,
           "opponent_ids": [
             18
@@ -34708,7 +34708,7 @@
             178
           ],
           "floor": 0.0,
-          "mean": 0.06,
+          "mean": 0.052,
           "opponent_id": 20,
           "opponent_ids": [
             20
@@ -34726,7 +34726,7 @@
             184
           ],
           "floor": 0.0,
-          "mean": 0.054,
+          "mean": 0.062,
           "opponent_id": 5,
           "opponent_ids": [
             5
@@ -34744,7 +34744,7 @@
             198
           ],
           "floor": 0.0,
-          "mean": 0.036,
+          "mean": 0.068,
           "opponent_id": 17,
           "opponent_ids": [
             17
@@ -34771,7 +34771,7 @@
             151
           ],
           "floor": 0.0,
-          "mean": 1.424,
+          "mean": 1.512,
           "opponent_id": 1,
           "opponent_ids": [
             1
@@ -34780,7 +34780,7 @@
           "was_home": false
         },
         "17": {
-          "ceiling": 6.0,
+          "ceiling": 7.0,
           "event": 17,
           "expected_minutes": 30.191,
           "fixture_count": 1,
@@ -34789,7 +34789,7 @@
             168
           ],
           "floor": 0.0,
-          "mean": 1.878,
+          "mean": 1.994,
           "opponent_id": 18,
           "opponent_ids": [
             18
@@ -34798,7 +34798,7 @@
           "was_home": true
         },
         "18": {
-          "ceiling": 6.0,
+          "ceiling": 7.0,
           "event": 18,
           "expected_minutes": 30.191,
           "fixture_count": 1,
@@ -34807,7 +34807,7 @@
             178
           ],
           "floor": 0.0,
-          "mean": 1.904,
+          "mean": 1.986,
           "opponent_id": 20,
           "opponent_ids": [
             20
@@ -34816,7 +34816,7 @@
           "was_home": true
         },
         "19": {
-          "ceiling": 6.0,
+          "ceiling": 5.0,
           "event": 19,
           "expected_minutes": 30.191,
           "fixture_count": 1,
@@ -34825,7 +34825,7 @@
             184
           ],
           "floor": 0.0,
-          "mean": 1.618,
+          "mean": 1.56,
           "opponent_id": 5,
           "opponent_ids": [
             5
@@ -34843,7 +34843,7 @@
             198
           ],
           "floor": 0.0,
-          "mean": 1.922,
+          "mean": 1.814,
           "opponent_id": 17,
           "opponent_ids": [
             17
@@ -34870,7 +34870,7 @@
             151
           ],
           "floor": 0.0,
-          "mean": 0.322,
+          "mean": 0.35,
           "opponent_id": 1,
           "opponent_ids": [
             1
@@ -34879,7 +34879,7 @@
           "was_home": false
         },
         "17": {
-          "ceiling": 1.0,
+          "ceiling": 2.0,
           "event": 17,
           "expected_minutes": 11.326,
           "fixture_count": 1,
@@ -34888,7 +34888,7 @@
             168
           ],
           "floor": 0.0,
-          "mean": 0.534,
+          "mean": 0.574,
           "opponent_id": 18,
           "opponent_ids": [
             18
@@ -34906,7 +34906,7 @@
             178
           ],
           "floor": 0.0,
-          "mean": 0.506,
+          "mean": 0.528,
           "opponent_id": 20,
           "opponent_ids": [
             20
@@ -34924,7 +34924,7 @@
             184
           ],
           "floor": 0.0,
-          "mean": 0.49,
+          "mean": 0.396,
           "opponent_id": 5,
           "opponent_ids": [
             5
@@ -34933,7 +34933,7 @@
           "was_home": false
         },
         "20": {
-          "ceiling": 1.0,
+          "ceiling": 2.0,
           "event": 20,
           "expected_minutes": 11.326,
           "fixture_count": 1,
@@ -34942,7 +34942,7 @@
             198
           ],
           "floor": 0.0,
-          "mean": 0.384,
+          "mean": 0.704,
           "opponent_id": 17,
           "opponent_ids": [
             17
@@ -34969,7 +34969,7 @@
             151
           ],
           "floor": 0.0,
-          "mean": 2.322,
+          "mean": 2.224,
           "opponent_id": 1,
           "opponent_ids": [
             1
@@ -34987,7 +34987,7 @@
             168
           ],
           "floor": 0.0,
-          "mean": 2.764,
+          "mean": 3.006,
           "opponent_id": 18,
           "opponent_ids": [
             18
@@ -35005,7 +35005,7 @@
             178
           ],
           "floor": 0.0,
-          "mean": 3.092,
+          "mean": 3.236,
           "opponent_id": 20,
           "opponent_ids": [
             20
@@ -35023,7 +35023,7 @@
             184
           ],
           "floor": 0.0,
-          "mean": 2.558,
+          "mean": 2.566,
           "opponent_id": 5,
           "opponent_ids": [
             5
@@ -35041,7 +35041,7 @@
             198
           ],
           "floor": 0.0,
-          "mean": 3.248,
+          "mean": 3.376,
           "opponent_id": 17,
           "opponent_ids": [
             17
@@ -35068,7 +35068,7 @@
             151
           ],
           "floor": 0.0,
-          "mean": 2.488,
+          "mean": 2.45,
           "opponent_id": 1,
           "opponent_ids": [
             1
@@ -35086,7 +35086,7 @@
             168
           ],
           "floor": 0.0,
-          "mean": 3.216,
+          "mean": 3.31,
           "opponent_id": 18,
           "opponent_ids": [
             18
@@ -35104,7 +35104,7 @@
             178
           ],
           "floor": 0.0,
-          "mean": 3.58,
+          "mean": 3.618,
           "opponent_id": 20,
           "opponent_ids": [
             20
@@ -35122,7 +35122,7 @@
             184
           ],
           "floor": 0.0,
-          "mean": 2.982,
+          "mean": 3.11,
           "opponent_id": 5,
           "opponent_ids": [
             5
@@ -35140,7 +35140,7 @@
             198
           ],
           "floor": 0.0,
-          "mean": 3.7,
+          "mean": 3.804,
           "opponent_id": 17,
           "opponent_ids": [
             17
@@ -35158,93 +35158,93 @@
       "effective_ownership": null,
       "gameweeks": {
         "16": {
-          "ceiling": 2.0,
+          "ceiling": 3.0,
           "event": 16,
-          "expected_minutes": 15.22,
+          "expected_minutes": 28.344,
           "fixture_count": 1,
           "fixture_id": 151,
           "fixture_ids": [
             151
           ],
           "floor": 0.0,
-          "mean": 0.536,
+          "mean": 0.92,
           "opponent_id": 1,
           "opponent_ids": [
             1
           ],
-          "start_probability": 0.163,
+          "start_probability": 0.326,
           "was_home": false
         },
         "17": {
-          "ceiling": 2.0,
+          "ceiling": 6.0,
           "event": 17,
-          "expected_minutes": 15.22,
+          "expected_minutes": 28.344,
           "fixture_count": 1,
           "fixture_id": 168,
           "fixture_ids": [
             168
           ],
           "floor": 0.0,
-          "mean": 0.794,
+          "mean": 1.346,
           "opponent_id": 18,
           "opponent_ids": [
             18
           ],
-          "start_probability": 0.163,
+          "start_probability": 0.326,
           "was_home": true
         },
         "18": {
-          "ceiling": 3.0,
+          "ceiling": 6.0,
           "event": 18,
-          "expected_minutes": 15.22,
+          "expected_minutes": 28.344,
           "fixture_count": 1,
           "fixture_id": 178,
           "fixture_ids": [
             178
           ],
           "floor": 0.0,
-          "mean": 0.814,
+          "mean": 1.32,
           "opponent_id": 20,
           "opponent_ids": [
             20
           ],
-          "start_probability": 0.163,
+          "start_probability": 0.326,
           "was_home": true
         },
         "19": {
-          "ceiling": 2.0,
+          "ceiling": 4.0,
           "event": 19,
-          "expected_minutes": 15.22,
+          "expected_minutes": 28.344,
           "fixture_count": 1,
           "fixture_id": 184,
           "fixture_ids": [
             184
           ],
           "floor": 0.0,
-          "mean": 0.474,
+          "mean": 1.008,
           "opponent_id": 5,
           "opponent_ids": [
             5
           ],
-          "start_probability": 0.163,
+          "start_probability": 0.326,
           "was_home": false
         },
         "20": {
-          "ceiling": 2.0,
+          "ceiling": 6.0,
           "event": 20,
-          "expected_minutes": 15.22,
+          "expected_minutes": 28.344,
           "fixture_count": 1,
           "fixture_id": 198,
           "fixture_ids": [
             198
           ],
           "floor": 0.0,
-          "mean": 0.638,
+          "mean": 1.358,
           "opponent_id": 17,
           "opponent_ids": [
             17
           ],
-          "start_probability": 0.163,
+          "start_probability": 0.326,
           "was_home": true
         }
       },
@@ -35464,7 +35464,7 @@
             151
           ],
           "floor": 0.0,
-          "mean": 0.606,
+          "mean": 0.6,
           "opponent_id": 1,
           "opponent_ids": [
             1
@@ -35482,7 +35482,7 @@
             168
           ],
           "floor": 0.0,
-          "mean": 0.792,
+          "mean": 0.884,
           "opponent_id": 18,
           "opponent_ids": [
             18
@@ -35491,7 +35491,7 @@
           "was_home": true
         },
         "18": {
-          "ceiling": 2.0,
+          "ceiling": 4.0,
           "event": 18,
           "expected_minutes": 18.573,
           "fixture_count": 1,
@@ -35500,7 +35500,7 @@
             178
           ],
           "floor": 0.0,
-          "mean": 0.748,
+          "mean": 0.936,
           "opponent_id": 20,
           "opponent_ids": [
             20
@@ -35518,7 +35518,7 @@
             184
           ],
           "floor": 0.0,
-          "mean": 0.65,
+          "mean": 0.756,
           "opponent_id": 5,
           "opponent_ids": [
             5
@@ -35536,7 +35536,7 @@
             198
           ],
           "floor": 0.0,
-          "mean": 0.744,
+          "mean": 0.738,
           "opponent_id": 17,
           "opponent_ids": [
             17
@@ -35563,7 +35563,7 @@
             151
           ],
           "floor": 0.0,
-          "mean": 0.448,
+          "mean": 0.514,
           "opponent_id": 1,
           "opponent_ids": [
             1
@@ -35581,7 +35581,7 @@
             168
           ],
           "floor": 0.0,
-          "mean": 0.662,
+          "mean": 0.612,
           "opponent_id": 18,
           "opponent_ids": [
             18
@@ -35599,7 +35599,7 @@
             178
           ],
           "floor": 0.0,
-          "mean": 0.742,
+          "mean": 0.68,
           "opponent_id": 20,
           "opponent_ids": [
             20
@@ -35626,7 +35626,7 @@
           "was_home": false
         },
         "20": {
-          "ceiling": 2.0,
+          "ceiling": 3.0,
           "event": 20,
           "expected_minutes": 13.653,
           "fixture_count": 1,
@@ -35635,7 +35635,7 @@
             198
           ],
           "floor": 0.0,
-          "mean": 0.812,
+          "mean": 0.844,
           "opponent_id": 17,
           "opponent_ids": [
             17
@@ -35653,7 +35653,7 @@
       "effective_ownership": null,
       "gameweeks": {
         "16": {
-          "ceiling": 6.0,
+          "ceiling": 5.0,
           "event": 16,
           "expected_minutes": 43.77,
           "fixture_count": 1,
@@ -35662,7 +35662,7 @@
             151
           ],
           "floor": 0.0,
-          "mean": 1.694,
+          "mean": 1.428,
           "opponent_id": 1,
           "opponent_ids": [
             1
@@ -35680,7 +35680,7 @@
             168
           ],
           "floor": 0.0,
-          "mean": 1.996,
+          "mean": 1.96,
           "opponent_id": 18,
           "opponent_ids": [
             18
@@ -35689,7 +35689,7 @@
           "was_home": true
         },
         "18": {
-          "ceiling": 6.0,
+          "ceiling": 7.0,
           "event": 18,
           "expected_minutes": 43.77,
           "fixture_count": 1,
@@ -35698,7 +35698,7 @@
             178
           ],
           "floor": 0.0,
-          "mean": 1.984,
+          "mean": 2.308,
           "opponent_id": 20,
           "opponent_ids": [
             20
@@ -35716,7 +35716,7 @@
             184
           ],
           "floor": 0.0,
-          "mean": 1.918,
+          "mean": 1.738,
           "opponent_id": 5,
           "opponent_ids": [
             5
@@ -35734,7 +35734,7 @@
             198
           ],
           "floor": 0.0,
-          "mean": 2.24,
+          "mean": 2.376,
           "opponent_id": 17,
           "opponent_ids": [
             17
@@ -35761,7 +35761,7 @@
             151
           ],
           "floor": 0.0,
-          "mean": 0.052,
+          "mean": 0.044,
           "opponent_id": 1,
           "opponent_ids": [
             1
@@ -35779,7 +35779,7 @@
             168
           ],
           "floor": 0.0,
-          "mean": 0.126,
+          "mean": 0.128,
           "opponent_id": 18,
           "opponent_ids": [
             18
@@ -35797,7 +35797,7 @@
             178
           ],
           "floor": 0.0,
-          "mean": 0.166,
+          "mean": 0.124,
           "opponent_id": 20,
           "opponent_ids": [
             20
@@ -35815,7 +35815,7 @@
             184
           ],
           "floor": 0.0,
-          "mean": 0.118,
+          "mean": 0.076,
           "opponent_id": 5,
           "opponent_ids": [
             5
@@ -35833,7 +35833,7 @@
             198
           ],
           "floor": 0.0,
-          "mean": 0.112,
+          "mean": 0.178,
           "opponent_id": 17,
           "opponent_ids": [
             17
@@ -35959,7 +35959,7 @@
             151
           ],
           "floor": 1.0,
-          "mean": 3.932,
+          "mean": 3.83,
           "opponent_id": 1,
           "opponent_ids": [
             1
@@ -35977,7 +35977,7 @@
             168
           ],
           "floor": 1.0,
-          "mean": 4.796,
+          "mean": 4.792,
           "opponent_id": 18,
           "opponent_ids": [
             18
@@ -35986,7 +35986,7 @@
           "was_home": true
         },
         "18": {
-          "ceiling": 10.0,
+          "ceiling": 11.0,
           "event": 18,
           "expected_minutes": 77.613,
           "fixture_count": 1,
@@ -35995,7 +35995,7 @@
             178
           ],
           "floor": 2.0,
-          "mean": 5.314,
+          "mean": 5.34,
           "opponent_id": 20,
           "opponent_ids": [
             20
@@ -36013,7 +36013,7 @@
             184
           ],
           "floor": 1.0,
-          "mean": 4.422,
+          "mean": 4.54,
           "opponent_id": 5,
           "opponent_ids": [
             5
@@ -36031,7 +36031,7 @@
             198
           ],
           "floor": 1.0,
-          "mean": 5.058,
+          "mean": 5.038,
           "opponent_id": 17,
           "opponent_ids": [
             17
@@ -36057,8 +36057,8 @@
           "fixture_ids": [
             151
           ],
-          "floor": 1.0,
-          "mean": 3.954,
+          "floor": 0.0,
+          "mean": 3.736,
           "opponent_id": 1,
           "opponent_ids": [
             1
@@ -36075,8 +36075,8 @@
           "fixture_ids": [
             168
           ],
-          "floor": 1.0,
-          "mean": 4.924,
+          "floor": 0.0,
+          "mean": 4.608,
           "opponent_id": 18,
           "opponent_ids": [
             18
@@ -36085,7 +36085,7 @@
           "was_home": true
         },
         "18": {
-          "ceiling": 10.0,
+          "ceiling": 11.0,
           "event": 18,
           "expected_minutes": 71.529,
           "fixture_count": 1,
@@ -36093,8 +36093,8 @@
           "fixture_ids": [
             178
           ],
-          "floor": 0.0,
-          "mean": 4.956,
+          "floor": 1.0,
+          "mean": 5.074,
           "opponent_id": 20,
           "opponent_ids": [
             20
@@ -36103,7 +36103,7 @@
           "was_home": true
         },
         "19": {
-          "ceiling": 10.0,
+          "ceiling": 9.0,
           "event": 19,
           "expected_minutes": 71.529,
           "fixture_count": 1,
@@ -36112,7 +36112,7 @@
             184
           ],
           "floor": 0.0,
-          "mean": 4.634,
+          "mean": 4.268,
           "opponent_id": 5,
           "opponent_ids": [
             5
@@ -36130,7 +36130,7 @@
             198
           ],
           "floor": 0.0,
-          "mean": 4.992,
+          "mean": 5.242,
           "opponent_id": 17,
           "opponent_ids": [
             17
@@ -36157,7 +36157,7 @@
             151
           ],
           "floor": 0.0,
-          "mean": 1.964,
+          "mean": 1.95,
           "opponent_id": 1,
           "opponent_ids": [
             1
@@ -36166,7 +36166,7 @@
           "was_home": false
         },
         "17": {
-          "ceiling": 6.0,
+          "ceiling": 7.0,
           "event": 17,
           "expected_minutes": 43.535,
           "fixture_count": 1,
@@ -36175,7 +36175,7 @@
             168
           ],
           "floor": 0.0,
-          "mean": 2.29,
+          "mean": 2.326,
           "opponent_id": 18,
           "opponent_ids": [
             18
@@ -36193,7 +36193,7 @@
             178
           ],
           "floor": 0.0,
-          "mean": 2.386,
+          "mean": 2.356,
           "opponent_id": 20,
           "opponent_ids": [
             20
@@ -36202,7 +36202,7 @@
           "was_home": true
         },
         "19": {
-          "ceiling": 6.0,
+          "ceiling": 5.0,
           "event": 19,
           "expected_minutes": 43.535,
           "fixture_count": 1,
@@ -36211,7 +36211,7 @@
             184
           ],
           "floor": 0.0,
-          "mean": 2.222,
+          "mean": 2.138,
           "opponent_id": 5,
           "opponent_ids": [
             5
@@ -36220,7 +36220,7 @@
           "was_home": false
         },
         "20": {
-          "ceiling": 8.0,
+          "ceiling": 7.0,
           "event": 20,
           "expected_minutes": 43.535,
           "fixture_count": 1,
@@ -36229,7 +36229,7 @@
             198
           ],
           "floor": 0.0,
-          "mean": 2.512,
+          "mean": 2.604,
           "opponent_id": 17,
           "opponent_ids": [
             17
@@ -36247,7 +36247,7 @@
       "effective_ownership": null,
       "gameweeks": {
         "16": {
-          "ceiling": 4.0,
+          "ceiling": 3.0,
           "event": 16,
           "expected_minutes": 26.399,
           "fixture_count": 1,
@@ -36256,7 +36256,7 @@
             151
           ],
           "floor": 0.0,
-          "mean": 1.128,
+          "mean": 1.126,
           "opponent_id": 1,
           "opponent_ids": [
             1
@@ -36274,7 +36274,7 @@
             168
           ],
           "floor": 0.0,
-          "mean": 1.42,
+          "mean": 1.29,
           "opponent_id": 18,
           "opponent_ids": [
             18
@@ -36292,7 +36292,7 @@
             178
           ],
           "floor": 0.0,
-          "mean": 1.572,
+          "mean": 1.672,
           "opponent_id": 20,
           "opponent_ids": [
             20
@@ -36310,7 +36310,7 @@
             184
           ],
           "floor": 0.0,
-          "mean": 1.44,
+          "mean": 1.384,
           "opponent_id": 5,
           "opponent_ids": [
             5
@@ -36328,7 +36328,7 @@
             198
           ],
           "floor": 0.0,
-          "mean": 1.568,
+          "mean": 1.528,
           "opponent_id": 17,
           "opponent_ids": [
             17
@@ -36346,7 +36346,7 @@
       "effective_ownership": null,
       "gameweeks": {
         "16": {
-          "ceiling": 6.0,
+          "ceiling": 5.0,
           "event": 16,
           "expected_minutes": 74.564,
           "fixture_count": 1,
@@ -36355,7 +36355,7 @@
             151
           ],
           "floor": 1.0,
-          "mean": 3.066,
+          "mean": 3.068,
           "opponent_id": 1,
           "opponent_ids": [
             1
@@ -36364,7 +36364,7 @@
           "was_home": false
         },
         "17": {
-          "ceiling": 7.0,
+          "ceiling": 6.0,
           "event": 17,
           "expected_minutes": 74.564,
           "fixture_count": 1,
@@ -36373,7 +36373,7 @@
             168
           ],
           "floor": 1.0,
-          "mean": 3.478,
+          "mean": 3.36,
           "opponent_id": 18,
           "opponent_ids": [
             18
@@ -36391,7 +36391,7 @@
             178
           ],
           "floor": 1.0,
-          "mean": 3.796,
+          "mean": 3.764,
           "opponent_id": 20,
           "opponent_ids": [
             20
@@ -36400,7 +36400,7 @@
           "was_home": true
         },
         "19": {
-          "ceiling": 6.0,
+          "ceiling": 7.0,
           "event": 19,
           "expected_minutes": 74.564,
           "fixture_count": 1,
@@ -36408,8 +36408,8 @@
           "fixture_ids": [
             184
           ],
-          "floor": 0.0,
-          "mean": 3.172,
+          "floor": 1.0,
+          "mean": 3.482,
           "opponent_id": 5,
           "opponent_ids": [
             5
@@ -36426,8 +36426,8 @@
           "fixture_ids": [
             198
           ],
-          "floor": 1.0,
-          "mean": 3.658,
+          "floor": 0.0,
+          "mean": 3.748,
           "opponent_id": 17,
           "opponent_ids": [
             17
@@ -36454,7 +36454,7 @@
             151
           ],
           "floor": 0.0,
-          "mean": 1.068,
+          "mean": 1.008,
           "opponent_id": 1,
           "opponent_ids": [
             1
@@ -36472,7 +36472,7 @@
             168
           ],
           "floor": 0.0,
-          "mean": 1.262,
+          "mean": 1.246,
           "opponent_id": 18,
           "opponent_ids": [
             18
@@ -36481,7 +36481,7 @@
           "was_home": true
         },
         "18": {
-          "ceiling": 4.0,
+          "ceiling": 5.0,
           "event": 18,
           "expected_minutes": 19.985,
           "fixture_count": 1,
@@ -36490,7 +36490,7 @@
             178
           ],
           "floor": 0.0,
-          "mean": 1.27,
+          "mean": 1.486,
           "opponent_id": 20,
           "opponent_ids": [
             20
@@ -36508,7 +36508,7 @@
             184
           ],
           "floor": 0.0,
-          "mean": 1.23,
+          "mean": 1.126,
           "opponent_id": 5,
           "opponent_ids": [
             5
@@ -36517,7 +36517,7 @@
           "was_home": false
         },
         "20": {
-          "ceiling": 6.0,
+          "ceiling": 4.0,
           "event": 20,
           "expected_minutes": 19.985,
           "fixture_count": 1,
@@ -36526,7 +36526,7 @@
             198
           ],
           "floor": 0.0,
-          "mean": 1.438,
+          "mean": 1.266,
           "opponent_id": 17,
           "opponent_ids": [
             17
@@ -36553,7 +36553,7 @@
             151
           ],
           "floor": 0.0,
-          "mean": 1.682,
+          "mean": 1.738,
           "opponent_id": 1,
           "opponent_ids": [
             1
@@ -36571,7 +36571,7 @@
             168
           ],
           "floor": 0.0,
-          "mean": 2.01,
+          "mean": 2.034,
           "opponent_id": 18,
           "opponent_ids": [
             18
@@ -36589,7 +36589,7 @@
             178
           ],
           "floor": 0.0,
-          "mean": 2.086,
+          "mean": 2.392,
           "opponent_id": 20,
           "opponent_ids": [
             20
@@ -36607,7 +36607,7 @@
             184
           ],
           "floor": 0.0,
-          "mean": 1.94,
+          "mean": 1.906,
           "opponent_id": 5,
           "opponent_ids": [
             5
@@ -36625,7 +36625,7 @@
             198
           ],
           "floor": 0.0,
-          "mean": 2.162,
+          "mean": 2.106,
           "opponent_id": 17,
           "opponent_ids": [
             17
@@ -36652,7 +36652,7 @@
             151
           ],
           "floor": 0.0,
-          "mean": 2.288,
+          "mean": 2.394,
           "opponent_id": 1,
           "opponent_ids": [
             1
@@ -36661,7 +36661,7 @@
           "was_home": false
         },
         "17": {
-          "ceiling": 5.0,
+          "ceiling": 6.0,
           "event": 17,
           "expected_minutes": 49.745,
           "fixture_count": 1,
@@ -36670,7 +36670,7 @@
             168
           ],
           "floor": 0.0,
-          "mean": 2.424,
+          "mean": 2.51,
           "opponent_id": 18,
           "opponent_ids": [
             18
@@ -36688,7 +36688,7 @@
             178
           ],
           "floor": 0.0,
-          "mean": 2.518,
+          "mean": 2.558,
           "opponent_id": 20,
           "opponent_ids": [
             20
@@ -36706,7 +36706,7 @@
             184
           ],
           "floor": 0.0,
-          "mean": 2.322,
+          "mean": 2.546,
           "opponent_id": 5,
           "opponent_ids": [
             5
@@ -36724,7 +36724,7 @@
             198
           ],
           "floor": 0.0,
-          "mean": 2.662,
+          "mean": 2.436,
           "opponent_id": 17,
           "opponent_ids": [
             17
@@ -36850,7 +36850,7 @@
             151
           ],
           "floor": 0.0,
-          "mean": 0.202,
+          "mean": 0.232,
           "opponent_id": 1,
           "opponent_ids": [
             1
@@ -36868,7 +36868,7 @@
             168
           ],
           "floor": 0.0,
-          "mean": 0.166,
+          "mean": 0.19,
           "opponent_id": 18,
           "opponent_ids": [
             18
@@ -36886,7 +36886,7 @@
             178
           ],
           "floor": 0.0,
-          "mean": 0.154,
+          "mean": 0.246,
           "opponent_id": 20,
           "opponent_ids": [
             20
@@ -36904,7 +36904,7 @@
             184
           ],
           "floor": 0.0,
-          "mean": 0.284,
+          "mean": 0.176,
           "opponent_id": 5,
           "opponent_ids": [
             5
@@ -36922,7 +36922,7 @@
             198
           ],
           "floor": 0.0,
-          "mean": 0.224,
+          "mean": 0.22,
           "opponent_id": 17,
           "opponent_ids": [
             17
@@ -36949,7 +36949,7 @@
             151
           ],
           "floor": 0.0,
-          "mean": 0.474,
+          "mean": 0.504,
           "opponent_id": 1,
           "opponent_ids": [
             1
@@ -36967,7 +36967,7 @@
             168
           ],
           "floor": 0.0,
-          "mean": 0.614,
+          "mean": 0.546,
           "opponent_id": 18,
           "opponent_ids": [
             18
@@ -36976,7 +36976,7 @@
           "was_home": true
         },
         "18": {
-          "ceiling": 1.0,
+          "ceiling": 2.0,
           "event": 18,
           "expected_minutes": 10.358,
           "fixture_count": 1,
@@ -36985,7 +36985,7 @@
             178
           ],
           "floor": 0.0,
-          "mean": 0.534,
+          "mean": 0.728,
           "opponent_id": 20,
           "opponent_ids": [
             20
@@ -37003,7 +37003,7 @@
             184
           ],
           "floor": 0.0,
-          "mean": 0.662,
+          "mean": 0.584,
           "opponent_id": 5,
           "opponent_ids": [
             5
@@ -37021,7 +37021,7 @@
             198
           ],
           "floor": 0.0,
-          "mean": 0.73,
+          "mean": 0.688,
           "opponent_id": 17,
           "opponent_ids": [
             17
@@ -37147,7 +37147,7 @@
             151
           ],
           "floor": 0.0,
-          "mean": 0.134,
+          "mean": 0.2,
           "opponent_id": 1,
           "opponent_ids": [
             1
@@ -37165,7 +37165,7 @@
             168
           ],
           "floor": 0.0,
-          "mean": 0.248,
+          "mean": 0.182,
           "opponent_id": 18,
           "opponent_ids": [
             18
@@ -37183,7 +37183,7 @@
             178
           ],
           "floor": 0.0,
-          "mean": 0.168,
+          "mean": 0.202,
           "opponent_id": 20,
           "opponent_ids": [
             20
@@ -37201,7 +37201,7 @@
             184
           ],
           "floor": 0.0,
-          "mean": 0.164,
+          "mean": 0.142,
           "opponent_id": 5,
           "opponent_ids": [
             5
@@ -37219,7 +37219,7 @@
             198
           ],
           "floor": 0.0,
-          "mean": 0.224,
+          "mean": 0.198,
           "opponent_id": 17,
           "opponent_ids": [
             17
@@ -37246,7 +37246,7 @@
             151
           ],
           "floor": 0.0,
-          "mean": 0.202,
+          "mean": 0.146,
           "opponent_id": 1,
           "opponent_ids": [
             1
@@ -37264,7 +37264,7 @@
             168
           ],
           "floor": 0.0,
-          "mean": 0.18,
+          "mean": 0.19,
           "opponent_id": 18,
           "opponent_ids": [
             18
@@ -37282,7 +37282,7 @@
             178
           ],
           "floor": 0.0,
-          "mean": 0.242,
+          "mean": 0.24,
           "opponent_id": 20,
           "opponent_ids": [
             20
@@ -37300,7 +37300,7 @@
             184
           ],
           "floor": 0.0,
-          "mean": 0.204,
+          "mean": 0.18,
           "opponent_id": 5,
           "opponent_ids": [
             5
@@ -37318,7 +37318,7 @@
             198
           ],
           "floor": 0.0,
-          "mean": 0.18,
+          "mean": 0.214,
           "opponent_id": 17,
           "opponent_ids": [
             17
@@ -37534,7 +37534,7 @@
       "effective_ownership": null,
       "gameweeks": {
         "16": {
-          "ceiling": 2.0,
+          "ceiling": 3.0,
           "event": 16,
           "expected_minutes": 19.737,
           "fixture_count": 1,
@@ -37543,7 +37543,7 @@
             151
           ],
           "floor": 0.0,
-          "mean": 0.816,
+          "mean": 0.87,
           "opponent_id": 1,
           "opponent_ids": [
             1
@@ -37561,7 +37561,7 @@
             168
           ],
           "floor": 0.0,
-          "mean": 1.092,
+          "mean": 1.128,
           "opponent_id": 18,
           "opponent_ids": [
             18
@@ -37570,7 +37570,7 @@
           "was_home": true
         },
         "18": {
-          "ceiling": 4.0,
+          "ceiling": 5.0,
           "event": 18,
           "expected_minutes": 19.737,
           "fixture_count": 1,
@@ -37579,7 +37579,7 @@
             178
           ],
           "floor": 0.0,
-          "mean": 1.152,
+          "mean": 1.244,
           "opponent_id": 20,
           "opponent_ids": [
             20
@@ -37597,7 +37597,7 @@
             184
           ],
           "floor": 0.0,
-          "mean": 0.98,
+          "mean": 1.036,
           "opponent_id": 5,
           "opponent_ids": [
             5
@@ -37606,7 +37606,7 @@
           "was_home": false
         },
         "20": {
-          "ceiling": 5.0,
+          "ceiling": 6.0,
           "event": 20,
           "expected_minutes": 19.737,
           "fixture_count": 1,
@@ -37615,7 +37615,7 @@
             198
           ],
           "floor": 0.0,
-          "mean": 1.188,
+          "mean": 1.358,
           "opponent_id": 17,
           "opponent_ids": [
             17
@@ -44266,7 +44266,7 @@
       "effective_ownership": null,
       "gameweeks": {
         "16": {
-          "ceiling": 7.0,
+          "ceiling": 6.0,
           "event": 16,
           "expected_minutes": 44.764,
           "fixture_count": 1,
@@ -44275,7 +44275,7 @@
             160
           ],
           "floor": 0.0,
-          "mean": 2.37,
+          "mean": 1.998,
           "opponent_id": 8,
           "opponent_ids": [
             8
@@ -44293,7 +44293,7 @@
             164
           ],
           "floor": 0.0,
-          "mean": 1.684,
+          "mean": 1.902,
           "opponent_id": 9,
           "opponent_ids": [
             9
@@ -44311,7 +44311,7 @@
             178
           ],
           "floor": 0.0,
-          "mean": 1.734,
+          "mean": 1.694,
           "opponent_id": 16,
           "opponent_ids": [
             16
@@ -44329,7 +44329,7 @@
             190
           ],
           "floor": 0.0,
-          "mean": 2.21,
+          "mean": 2.236,
           "opponent_id": 11,
           "opponent_ids": [
             11
@@ -44347,7 +44347,7 @@
             200
           ],
           "floor": 0.0,
-          "mean": 1.946,
+          "mean": 1.968,
           "opponent_id": 14,
           "opponent_ids": [
             14
@@ -47245,7 +47245,7 @@
             160
           ],
           "floor": 1.0,
-          "mean": 3.256,
+          "mean": 3.168,
           "opponent_id": 8,
           "opponent_ids": [
             8
@@ -47262,8 +47262,8 @@
           "fixture_ids": [
             164
           ],
-          "floor": 0.0,
-          "mean": 2.842,
+          "floor": 1.0,
+          "mean": 2.902,
           "opponent_id": 9,
           "opponent_ids": [
             9
@@ -47281,7 +47281,7 @@
             178
           ],
           "floor": 0.0,
-          "mean": 2.754,
+          "mean": 2.692,
           "opponent_id": 16,
           "opponent_ids": [
             16
@@ -47299,7 +47299,7 @@
             190
           ],
           "floor": 1.0,
-          "mean": 3.55,
+          "mean": 3.568,
           "opponent_id": 11,
           "opponent_ids": [
             11
@@ -47317,7 +47317,7 @@
             200
           ],
           "floor": 1.0,
-          "mean": 3.236,
+          "mean": 3.014,
           "opponent_id": 14,
           "opponent_ids": [
             14
@@ -47542,7 +47542,7 @@
             160
           ],
           "floor": 0.0,
-          "mean": 0.048,
+          "mean": 0.024,
           "opponent_id": 8,
           "opponent_ids": [
             8
@@ -47596,7 +47596,7 @@
             190
           ],
           "floor": 0.0,
-          "mean": 0.082,
+          "mean": 0.04,
           "opponent_id": 11,
           "opponent_ids": [
             11
@@ -47614,7 +47614,7 @@
             200
           ],
           "floor": 0.0,
-          "mean": 0.044,
+          "mean": 0.046,
           "opponent_id": 14,
           "opponent_ids": [
             14
@@ -47740,7 +47740,7 @@
             160
           ],
           "floor": 0.0,
-          "mean": 4.25,
+          "mean": 4.142,
           "opponent_id": 8,
           "opponent_ids": [
             8
@@ -47758,7 +47758,7 @@
             164
           ],
           "floor": 0.0,
-          "mean": 3.834,
+          "mean": 3.892,
           "opponent_id": 9,
           "opponent_ids": [
             9
@@ -47776,7 +47776,7 @@
             178
           ],
           "floor": 0.0,
-          "mean": 3.48,
+          "mean": 3.584,
           "opponent_id": 16,
           "opponent_ids": [
             16
@@ -47794,7 +47794,7 @@
             190
           ],
           "floor": 0.0,
-          "mean": 4.586,
+          "mean": 4.44,
           "opponent_id": 11,
           "opponent_ids": [
             11
@@ -47812,7 +47812,7 @@
             200
           ],
           "floor": 0.0,
-          "mean": 4.008,
+          "mean": 3.696,
           "opponent_id": 14,
           "opponent_ids": [
             14
@@ -47839,7 +47839,7 @@
             160
           ],
           "floor": 0.0,
-          "mean": 3.308,
+          "mean": 3.106,
           "opponent_id": 8,
           "opponent_ids": [
             8
@@ -47857,7 +47857,7 @@
             164
           ],
           "floor": 0.0,
-          "mean": 2.834,
+          "mean": 2.754,
           "opponent_id": 9,
           "opponent_ids": [
             9
@@ -47866,7 +47866,7 @@
           "was_home": false
         },
         "18": {
-          "ceiling": 6.0,
+          "ceiling": 7.0,
           "event": 18,
           "expected_minutes": 63.812,
           "fixture_count": 1,
@@ -47875,7 +47875,7 @@
             178
           ],
           "floor": 0.0,
-          "mean": 2.284,
+          "mean": 2.386,
           "opponent_id": 16,
           "opponent_ids": [
             16
@@ -47893,7 +47893,7 @@
             190
           ],
           "floor": 0.0,
-          "mean": 3.728,
+          "mean": 3.682,
           "opponent_id": 11,
           "opponent_ids": [
             11
@@ -47911,7 +47911,7 @@
             200
           ],
           "floor": 0.0,
-          "mean": 2.962,
+          "mean": 2.836,
           "opponent_id": 14,
           "opponent_ids": [
             14
@@ -47929,7 +47929,7 @@
       "effective_ownership": null,
       "gameweeks": {
         "16": {
-          "ceiling": 2.0,
+          "ceiling": 1.0,
           "event": 16,
           "expected_minutes": 11.232,
           "fixture_count": 1,
@@ -47938,7 +47938,7 @@
             160
           ],
           "floor": 0.0,
-          "mean": 0.558,
+          "mean": 0.474,
           "opponent_id": 8,
           "opponent_ids": [
             8
@@ -47956,7 +47956,7 @@
             164
           ],
           "floor": 0.0,
-          "mean": 0.398,
+          "mean": 0.482,
           "opponent_id": 9,
           "opponent_ids": [
             9
@@ -47974,7 +47974,7 @@
             178
           ],
           "floor": 0.0,
-          "mean": 0.416,
+          "mean": 0.478,
           "opponent_id": 16,
           "opponent_ids": [
             16
@@ -47983,7 +47983,7 @@
           "was_home": false
         },
         "19": {
-          "ceiling": 2.0,
+          "ceiling": 1.0,
           "event": 19,
           "expected_minutes": 11.232,
           "fixture_count": 1,
@@ -47992,7 +47992,7 @@
             190
           ],
           "floor": 0.0,
-          "mean": 0.52,
+          "mean": 0.432,
           "opponent_id": 11,
           "opponent_ids": [
             11
@@ -48010,7 +48010,7 @@
             200
           ],
           "floor": 0.0,
-          "mean": 0.46,
+          "mean": 0.512,
           "opponent_id": 14,
           "opponent_ids": [
             14
@@ -48037,7 +48037,7 @@
             160
           ],
           "floor": 0.0,
-          "mean": 3.056,
+          "mean": 3.004,
           "opponent_id": 8,
           "opponent_ids": [
             8
@@ -48055,7 +48055,7 @@
             164
           ],
           "floor": 0.0,
-          "mean": 2.76,
+          "mean": 2.662,
           "opponent_id": 9,
           "opponent_ids": [
             9
@@ -48073,7 +48073,7 @@
             178
           ],
           "floor": 0.0,
-          "mean": 2.526,
+          "mean": 2.492,
           "opponent_id": 16,
           "opponent_ids": [
             16
@@ -48091,7 +48091,7 @@
             190
           ],
           "floor": 0.0,
-          "mean": 3.404,
+          "mean": 3.456,
           "opponent_id": 11,
           "opponent_ids": [
             11
@@ -48109,7 +48109,7 @@
             200
           ],
           "floor": 0.0,
-          "mean": 2.96,
+          "mean": 2.716,
           "opponent_id": 14,
           "opponent_ids": [
             14
@@ -48334,7 +48334,7 @@
             160
           ],
           "floor": 0.0,
-          "mean": 2.55,
+          "mean": 2.53,
           "opponent_id": 8,
           "opponent_ids": [
             8
@@ -48343,7 +48343,7 @@
           "was_home": true
         },
         "17": {
-          "ceiling": 7.0,
+          "ceiling": 6.0,
           "event": 17,
           "expected_minutes": 48.476,
           "fixture_count": 1,
@@ -48352,7 +48352,7 @@
             164
           ],
           "floor": 0.0,
-          "mean": 2.218,
+          "mean": 2.134,
           "opponent_id": 9,
           "opponent_ids": [
             9
@@ -48370,7 +48370,7 @@
             178
           ],
           "floor": 0.0,
-          "mean": 2.318,
+          "mean": 2.202,
           "opponent_id": 16,
           "opponent_ids": [
             16
@@ -48388,7 +48388,7 @@
             190
           ],
           "floor": 0.0,
-          "mean": 2.728,
+          "mean": 2.73,
           "opponent_id": 11,
           "opponent_ids": [
             11
@@ -48397,7 +48397,7 @@
           "was_home": true
         },
         "20": {
-          "ceiling": 8.0,
+          "ceiling": 6.0,
           "event": 20,
           "expected_minutes": 48.476,
           "fixture_count": 1,
@@ -48406,7 +48406,7 @@
             200
           ],
           "floor": 0.0,
-          "mean": 2.428,
+          "mean": 2.158,
           "opponent_id": 14,
           "opponent_ids": [
             14
@@ -48631,7 +48631,7 @@
             160
           ],
           "floor": 0.0,
-          "mean": 2.368,
+          "mean": 1.998,
           "opponent_id": 8,
           "opponent_ids": [
             8
@@ -48649,7 +48649,7 @@
             164
           ],
           "floor": 0.0,
-          "mean": 1.708,
+          "mean": 1.732,
           "opponent_id": 9,
           "opponent_ids": [
             9
@@ -48667,7 +48667,7 @@
             178
           ],
           "floor": 0.0,
-          "mean": 1.784,
+          "mean": 1.778,
           "opponent_id": 16,
           "opponent_ids": [
             16
@@ -48685,7 +48685,7 @@
             190
           ],
           "floor": 0.0,
-          "mean": 2.258,
+          "mean": 2.242,
           "opponent_id": 11,
           "opponent_ids": [
             11
@@ -48703,7 +48703,7 @@
             200
           ],
           "floor": 0.0,
-          "mean": 2.076,
+          "mean": 1.962,
           "opponent_id": 14,
           "opponent_ids": [
             14
@@ -48721,93 +48721,93 @@
       "effective_ownership": null,
       "gameweeks": {
         "16": {
-          "ceiling": 0.0,
+          "ceiling": 7.0,
           "event": 16,
-          "expected_minutes": 0.0,
+          "expected_minutes": 34.163,
           "fixture_count": 1,
           "fixture_id": 160,
           "fixture_ids": [
             160
           ],
           "floor": 0.0,
-          "mean": 0.0,
+          "mean": 2.184,
           "opponent_id": 8,
           "opponent_ids": [
             8
           ],
-          "start_probability": 0.0,
+          "start_probability": 0.386,
           "was_home": true
         },
         "17": {
-          "ceiling": 0.0,
+          "ceiling": 6.0,
           "event": 17,
-          "expected_minutes": 0.0,
+          "expected_minutes": 34.163,
           "fixture_count": 1,
           "fixture_id": 164,
           "fixture_ids": [
             164
           ],
           "floor": 0.0,
-          "mean": 0.0,
+          "mean": 1.884,
           "opponent_id": 9,
           "opponent_ids": [
             9
           ],
-          "start_probability": 0.0,
+          "start_probability": 0.386,
           "was_home": false
         },
         "18": {
-          "ceiling": 0.0,
+          "ceiling": 4.0,
           "event": 18,
-          "expected_minutes": 0.0,
+          "expected_minutes": 34.163,
           "fixture_count": 1,
           "fixture_id": 178,
           "fixture_ids": [
             178
           ],
           "floor": 0.0,
-          "mean": 0.0,
+          "mean": 1.462,
           "opponent_id": 16,
           "opponent_ids": [
             16
           ],
-          "start_probability": 0.0,
+          "start_probability": 0.386,
           "was_home": false
         },
         "19": {
-          "ceiling": 0.0,
+          "ceiling": 7.0,
           "event": 19,
-          "expected_minutes": 0.0,
+          "expected_minutes": 34.163,
           "fixture_count": 1,
           "fixture_id": 190,
           "fixture_ids": [
             190
           ],
           "floor": 0.0,
-          "mean": 0.0,
+          "mean": 2.172,
           "opponent_id": 11,
           "opponent_ids": [
             11
           ],
-          "start_probability": 0.0,
+          "start_probability": 0.386,
           "was_home": true
         },
         "20": {
-          "ceiling": 0.0,
+          "ceiling": 5.0,
           "event": 20,
-          "expected_minutes": 0.0,
+          "expected_minutes": 34.163,
           "fixture_count": 1,
           "fixture_id": 200,
           "fixture_ids": [
             200
           ],
           "floor": 0.0,
-          "mean": 0.0,
+          "mean": 1.636,
           "opponent_id": 14,
           "opponent_ids": [
             14
           ],
-          "start_probability": 0.0,
+          "start_probability": 0.386,
           "was_home": true
         }
       },
@@ -48820,7 +48820,7 @@
       "effective_ownership": null,
       "gameweeks": {
         "16": {
-          "ceiling": 1.0,
+          "ceiling": 2.0,
           "event": 16,
           "expected_minutes": 10.742,
           "fixture_count": 1,
@@ -48829,7 +48829,7 @@
             160
           ],
           "floor": 0.0,
-          "mean": 0.564,
+          "mean": 0.634,
           "opponent_id": 8,
           "opponent_ids": [
             8
@@ -48838,7 +48838,7 @@
           "was_home": true
         },
         "17": {
-          "ceiling": 2.0,
+          "ceiling": 1.0,
           "event": 17,
           "expected_minutes": 10.742,
           "fixture_count": 1,
@@ -48847,7 +48847,7 @@
             164
           ],
           "floor": 0.0,
-          "mean": 0.624,
+          "mean": 0.468,
           "opponent_id": 9,
           "opponent_ids": [
             9
@@ -48865,7 +48865,7 @@
             178
           ],
           "floor": 0.0,
-          "mean": 0.584,
+          "mean": 0.498,
           "opponent_id": 16,
           "opponent_ids": [
             16
@@ -48874,7 +48874,7 @@
           "was_home": false
         },
         "19": {
-          "ceiling": 2.0,
+          "ceiling": 1.0,
           "event": 19,
           "expected_minutes": 10.742,
           "fixture_count": 1,
@@ -48883,7 +48883,7 @@
             190
           ],
           "floor": 0.0,
-          "mean": 0.688,
+          "mean": 0.534,
           "opponent_id": 11,
           "opponent_ids": [
             11
@@ -48901,7 +48901,7 @@
             200
           ],
           "floor": 0.0,
-          "mean": 0.558,
+          "mean": 0.614,
           "opponent_id": 14,
           "opponent_ids": [
             14
@@ -49027,7 +49027,7 @@
             160
           ],
           "floor": 0.0,
-          "mean": 2.254,
+          "mean": 1.98,
           "opponent_id": 8,
           "opponent_ids": [
             8
@@ -49045,7 +49045,7 @@
             164
           ],
           "floor": 0.0,
-          "mean": 1.862,
+          "mean": 2.02,
           "opponent_id": 9,
           "opponent_ids": [
             9
@@ -49063,7 +49063,7 @@
             178
           ],
           "floor": 0.0,
-          "mean": 2.002,
+          "mean": 1.876,
           "opponent_id": 16,
           "opponent_ids": [
             16
@@ -49081,7 +49081,7 @@
             190
           ],
           "floor": 0.0,
-          "mean": 2.226,
+          "mean": 2.28,
           "opponent_id": 11,
           "opponent_ids": [
             11
@@ -49090,7 +49090,7 @@
           "was_home": true
         },
         "20": {
-          "ceiling": 4.0,
+          "ceiling": 5.0,
           "event": 20,
           "expected_minutes": 56.244,
           "fixture_count": 1,
@@ -49099,7 +49099,7 @@
             200
           ],
           "floor": 0.0,
-          "mean": 2.034,
+          "mean": 2.222,
           "opponent_id": 14,
           "opponent_ids": [
             14
@@ -49315,7 +49315,7 @@
       "effective_ownership": null,
       "gameweeks": {
         "16": {
-          "ceiling": 3.0,
+          "ceiling": 4.0,
           "event": 16,
           "expected_minutes": 26.528,
           "fixture_count": 1,
@@ -49324,7 +49324,7 @@
             160
           ],
           "floor": 0.0,
-          "mean": 1.122,
+          "mean": 1.138,
           "opponent_id": 8,
           "opponent_ids": [
             8
@@ -49342,7 +49342,7 @@
             164
           ],
           "floor": 0.0,
-          "mean": 1.212,
+          "mean": 1.038,
           "opponent_id": 9,
           "opponent_ids": [
             9
@@ -49360,7 +49360,7 @@
             178
           ],
           "floor": 0.0,
-          "mean": 1.136,
+          "mean": 1.008,
           "opponent_id": 16,
           "opponent_ids": [
             16
@@ -49378,7 +49378,7 @@
             190
           ],
           "floor": 0.0,
-          "mean": 1.05,
+          "mean": 1.132,
           "opponent_id": 11,
           "opponent_ids": [
             11
@@ -49396,7 +49396,7 @@
             200
           ],
           "floor": 0.0,
-          "mean": 1.06,
+          "mean": 1.038,
           "opponent_id": 14,
           "opponent_ids": [
             14
@@ -49612,7 +49612,7 @@
       "effective_ownership": null,
       "gameweeks": {
         "16": {
-          "ceiling": 1.0,
+          "ceiling": 2.0,
           "event": 16,
           "expected_minutes": 10.358,
           "fixture_count": 1,
@@ -49621,7 +49621,7 @@
             160
           ],
           "floor": 0.0,
-          "mean": 0.51,
+          "mean": 0.526,
           "opponent_id": 8,
           "opponent_ids": [
             8
@@ -49639,7 +49639,7 @@
             164
           ],
           "floor": 0.0,
-          "mean": 0.458,
+          "mean": 0.468,
           "opponent_id": 9,
           "opponent_ids": [
             9
@@ -49657,7 +49657,7 @@
             178
           ],
           "floor": 0.0,
-          "mean": 0.626,
+          "mean": 0.56,
           "opponent_id": 16,
           "opponent_ids": [
             16
@@ -49675,7 +49675,7 @@
             190
           ],
           "floor": 0.0,
-          "mean": 0.54,
+          "mean": 0.642,
           "opponent_id": 11,
           "opponent_ids": [
             11
@@ -49693,7 +49693,7 @@
             200
           ],
           "floor": 0.0,
-          "mean": 0.626,
+          "mean": 0.592,
           "opponent_id": 14,
           "opponent_ids": [
             14
@@ -49720,7 +49720,7 @@
             160
           ],
           "floor": 0.0,
-          "mean": 1.972,
+          "mean": 2.008,
           "opponent_id": 8,
           "opponent_ids": [
             8
@@ -49738,7 +49738,7 @@
             164
           ],
           "floor": 0.0,
-          "mean": 1.874,
+          "mean": 1.998,
           "opponent_id": 9,
           "opponent_ids": [
             9
@@ -49756,7 +49756,7 @@
             178
           ],
           "floor": 0.0,
-          "mean": 1.826,
+          "mean": 1.778,
           "opponent_id": 16,
           "opponent_ids": [
             16
@@ -49774,7 +49774,7 @@
             190
           ],
           "floor": 0.0,
-          "mean": 2.19,
+          "mean": 2.138,
           "opponent_id": 11,
           "opponent_ids": [
             11
@@ -49792,7 +49792,7 @@
             200
           ],
           "floor": 0.0,
-          "mean": 1.89,
+          "mean": 1.9,
           "opponent_id": 14,
           "opponent_ids": [
             14
@@ -49819,7 +49819,7 @@
             160
           ],
           "floor": 0.0,
-          "mean": 2.64,
+          "mean": 2.502,
           "opponent_id": 8,
           "opponent_ids": [
             8
@@ -49828,7 +49828,7 @@
           "was_home": true
         },
         "17": {
-          "ceiling": 7.0,
+          "ceiling": 6.0,
           "event": 17,
           "expected_minutes": 44.503,
           "fixture_count": 1,
@@ -49837,7 +49837,7 @@
             164
           ],
           "floor": 0.0,
-          "mean": 2.374,
+          "mean": 2.234,
           "opponent_id": 9,
           "opponent_ids": [
             9
@@ -49855,7 +49855,7 @@
             178
           ],
           "floor": 0.0,
-          "mean": 2.106,
+          "mean": 2.11,
           "opponent_id": 16,
           "opponent_ids": [
             16
@@ -49864,7 +49864,7 @@
           "was_home": false
         },
         "19": {
-          "ceiling": 6.0,
+          "ceiling": 7.0,
           "event": 19,
           "expected_minutes": 44.503,
           "fixture_count": 1,
@@ -49873,7 +49873,7 @@
             190
           ],
           "floor": 0.0,
-          "mean": 2.37,
+          "mean": 2.33,
           "opponent_id": 11,
           "opponent_ids": [
             11
@@ -49891,7 +49891,7 @@
             200
           ],
           "floor": 0.0,
-          "mean": 2.388,
+          "mean": 2.096,
           "opponent_id": 14,
           "opponent_ids": [
             14
@@ -49918,7 +49918,7 @@
             160
           ],
           "floor": 0.0,
-          "mean": 1.492,
+          "mean": 1.388,
           "opponent_id": 8,
           "opponent_ids": [
             8
@@ -49936,7 +49936,7 @@
             164
           ],
           "floor": 0.0,
-          "mean": 1.412,
+          "mean": 1.444,
           "opponent_id": 9,
           "opponent_ids": [
             9
@@ -49945,7 +49945,7 @@
           "was_home": false
         },
         "18": {
-          "ceiling": 5.0,
+          "ceiling": 3.0,
           "event": 18,
           "expected_minutes": 26.873,
           "fixture_count": 1,
@@ -49954,7 +49954,7 @@
             178
           ],
           "floor": 0.0,
-          "mean": 1.402,
+          "mean": 1.152,
           "opponent_id": 16,
           "opponent_ids": [
             16
@@ -49972,7 +49972,7 @@
             190
           ],
           "floor": 0.0,
-          "mean": 1.524,
+          "mean": 1.726,
           "opponent_id": 11,
           "opponent_ids": [
             11
@@ -49990,7 +49990,7 @@
             200
           ],
           "floor": 0.0,
-          "mean": 1.576,
+          "mean": 1.538,
           "opponent_id": 14,
           "opponent_ids": [
             14
@@ -50908,7 +50908,7 @@
             154
           ],
           "floor": 0.0,
-          "mean": 1.606,
+          "mean": 1.604,
           "opponent_id": 5,
           "opponent_ids": [
             5
@@ -51106,7 +51106,7 @@
             154
           ],
           "floor": 0.0,
-          "mean": 0.76,
+          "mean": 0.748,
           "opponent_id": 5,
           "opponent_ids": [
             5
@@ -51898,7 +51898,7 @@
             154
           ],
           "floor": 0.0,
-          "mean": 1.682,
+          "mean": 1.69,
           "opponent_id": 5,
           "opponent_ids": [
             5
@@ -51997,7 +51997,7 @@
             158
           ],
           "floor": 0.0,
-          "mean": 2.778,
+          "mean": 2.784,
           "opponent_id": 15,
           "opponent_ids": [
             15
@@ -52015,7 +52015,7 @@
             166
           ],
           "floor": 1.0,
-          "mean": 3.24,
+          "mean": 3.218,
           "opponent_id": 14,
           "opponent_ids": [
             14
@@ -52033,7 +52033,7 @@
             176
           ],
           "floor": 1.0,
-          "mean": 3.806,
+          "mean": 3.938,
           "opponent_id": 13,
           "opponent_ids": [
             13
@@ -52051,7 +52051,7 @@
             190
           ],
           "floor": 1.0,
-          "mean": 3.23,
+          "mean": 3.246,
           "opponent_id": 20,
           "opponent_ids": [
             20
@@ -52069,7 +52069,7 @@
             199
           ],
           "floor": 1.0,
-          "mean": 3.232,
+          "mean": 3.052,
           "opponent_id": 18,
           "opponent_ids": [
             18
@@ -52195,7 +52195,7 @@
             158
           ],
           "floor": 0.0,
-          "mean": 0.466,
+          "mean": 0.458,
           "opponent_id": 15,
           "opponent_ids": [
             15
@@ -52204,7 +52204,7 @@
           "was_home": false
         },
         "17": {
-          "ceiling": 2.0,
+          "ceiling": 1.0,
           "event": 17,
           "expected_minutes": 10.188,
           "fixture_count": 1,
@@ -52213,7 +52213,7 @@
             166
           ],
           "floor": 0.0,
-          "mean": 0.662,
+          "mean": 0.502,
           "opponent_id": 14,
           "opponent_ids": [
             14
@@ -52231,7 +52231,7 @@
             176
           ],
           "floor": 0.0,
-          "mean": 0.552,
+          "mean": 0.556,
           "opponent_id": 13,
           "opponent_ids": [
             13
@@ -52249,7 +52249,7 @@
             190
           ],
           "floor": 0.0,
-          "mean": 0.576,
+          "mean": 0.586,
           "opponent_id": 20,
           "opponent_ids": [
             20
@@ -52258,7 +52258,7 @@
           "was_home": false
         },
         "20": {
-          "ceiling": 2.0,
+          "ceiling": 1.0,
           "event": 20,
           "expected_minutes": 10.188,
           "fixture_count": 1,
@@ -52267,7 +52267,7 @@
             199
           ],
           "floor": 0.0,
-          "mean": 0.604,
+          "mean": 0.47,
           "opponent_id": 18,
           "opponent_ids": [
             18
@@ -53374,7 +53374,7 @@
       "effective_ownership": null,
       "gameweeks": {
         "16": {
-          "ceiling": 3.0,
+          "ceiling": 4.0,
           "event": 16,
           "expected_minutes": 23.28,
           "fixture_count": 1,
@@ -53383,7 +53383,7 @@
             158
           ],
           "floor": 0.0,
-          "mean": 0.792,
+          "mean": 0.954,
           "opponent_id": 15,
           "opponent_ids": [
             15
@@ -53392,7 +53392,7 @@
           "was_home": false
         },
         "17": {
-          "ceiling": 5.0,
+          "ceiling": 4.0,
           "event": 17,
           "expected_minutes": 23.28,
           "fixture_count": 1,
@@ -53401,7 +53401,7 @@
             166
           ],
           "floor": 0.0,
-          "mean": 1.144,
+          "mean": 0.934,
           "opponent_id": 14,
           "opponent_ids": [
             14
@@ -53410,7 +53410,7 @@
           "was_home": true
         },
         "18": {
-          "ceiling": 6.0,
+          "ceiling": 4.0,
           "event": 18,
           "expected_minutes": 23.28,
           "fixture_count": 1,
@@ -53419,7 +53419,7 @@
             176
           ],
           "floor": 0.0,
-          "mean": 1.238,
+          "mean": 1.03,
           "opponent_id": 13,
           "opponent_ids": [
             13
@@ -53437,7 +53437,7 @@
             190
           ],
           "floor": 0.0,
-          "mean": 1.064,
+          "mean": 0.942,
           "opponent_id": 20,
           "opponent_ids": [
             20
@@ -53446,7 +53446,7 @@
           "was_home": false
         },
         "20": {
-          "ceiling": 4.0,
+          "ceiling": 3.0,
           "event": 20,
           "expected_minutes": 23.28,
           "fixture_count": 1,
@@ -53455,7 +53455,7 @@
             199
           ],
           "floor": 0.0,
-          "mean": 0.994,
+          "mean": 0.898,
           "opponent_id": 18,
           "opponent_ids": [
             18
@@ -53482,7 +53482,7 @@
             158
           ],
           "floor": 0.0,
-          "mean": 2.706,
+          "mean": 2.808,
           "opponent_id": 15,
           "opponent_ids": [
             15
@@ -53500,7 +53500,7 @@
             166
           ],
           "floor": 0.0,
-          "mean": 3.47,
+          "mean": 3.246,
           "opponent_id": 14,
           "opponent_ids": [
             14
@@ -53518,7 +53518,7 @@
             176
           ],
           "floor": 0.0,
-          "mean": 3.686,
+          "mean": 3.72,
           "opponent_id": 13,
           "opponent_ids": [
             13
@@ -53536,7 +53536,7 @@
             190
           ],
           "floor": 0.0,
-          "mean": 3.122,
+          "mean": 3.442,
           "opponent_id": 20,
           "opponent_ids": [
             20
@@ -53554,7 +53554,7 @@
             199
           ],
           "floor": 0.0,
-          "mean": 3.108,
+          "mean": 3.008,
           "opponent_id": 18,
           "opponent_ids": [
             18
@@ -53770,7 +53770,7 @@
       "effective_ownership": null,
       "gameweeks": {
         "16": {
-          "ceiling": 3.0,
+          "ceiling": 4.0,
           "event": 16,
           "expected_minutes": 29.382,
           "fixture_count": 1,
@@ -53779,7 +53779,7 @@
             158
           ],
           "floor": 0.0,
-          "mean": 1.064,
+          "mean": 1.222,
           "opponent_id": 15,
           "opponent_ids": [
             15
@@ -53797,7 +53797,7 @@
             166
           ],
           "floor": 0.0,
-          "mean": 1.3,
+          "mean": 1.294,
           "opponent_id": 14,
           "opponent_ids": [
             14
@@ -53815,7 +53815,7 @@
             176
           ],
           "floor": 0.0,
-          "mean": 1.174,
+          "mean": 1.178,
           "opponent_id": 13,
           "opponent_ids": [
             13
@@ -53824,7 +53824,7 @@
           "was_home": true
         },
         "19": {
-          "ceiling": 3.0,
+          "ceiling": 4.0,
           "event": 19,
           "expected_minutes": 29.382,
           "fixture_count": 1,
@@ -53833,7 +53833,7 @@
             190
           ],
           "floor": 0.0,
-          "mean": 1.094,
+          "mean": 1.15,
           "opponent_id": 20,
           "opponent_ids": [
             20
@@ -53851,7 +53851,7 @@
             199
           ],
           "floor": 0.0,
-          "mean": 1.406,
+          "mean": 1.254,
           "opponent_id": 18,
           "opponent_ids": [
             18
@@ -54076,7 +54076,7 @@
             154
           ],
           "floor": 1.0,
-          "mean": 3.688,
+          "mean": 3.692,
           "opponent_id": 5,
           "opponent_ids": [
             5
@@ -54130,7 +54130,7 @@
             181
           ],
           "floor": 1.0,
-          "mean": 3.326,
+          "mean": 3.318,
           "opponent_id": 1,
           "opponent_ids": [
             1
@@ -54175,7 +54175,7 @@
             154
           ],
           "floor": 0.0,
-          "mean": 2.01,
+          "mean": 2.02,
           "opponent_id": 5,
           "opponent_ids": [
             5
@@ -54229,7 +54229,7 @@
             181
           ],
           "floor": 0.0,
-          "mean": 1.766,
+          "mean": 1.782,
           "opponent_id": 1,
           "opponent_ids": [
             1
@@ -56452,7 +56452,7 @@
             160
           ],
           "floor": 0.0,
-          "mean": 0.416,
+          "mean": 0.398,
           "opponent_id": 8,
           "opponent_ids": [
             8
@@ -56470,7 +56470,7 @@
             164
           ],
           "floor": 0.0,
-          "mean": 0.308,
+          "mean": 0.364,
           "opponent_id": 9,
           "opponent_ids": [
             9
@@ -56488,7 +56488,7 @@
             178
           ],
           "floor": 0.0,
-          "mean": 0.418,
+          "mean": 0.316,
           "opponent_id": 16,
           "opponent_ids": [
             16
@@ -56506,7 +56506,7 @@
             190
           ],
           "floor": 0.0,
-          "mean": 0.402,
+          "mean": 0.372,
           "opponent_id": 11,
           "opponent_ids": [
             11
@@ -56524,7 +56524,7 @@
             200
           ],
           "floor": 0.0,
-          "mean": 0.346,
+          "mean": 0.412,
           "opponent_id": 14,
           "opponent_ids": [
             14
@@ -56551,7 +56551,7 @@
             160
           ],
           "floor": 0.0,
-          "mean": 1.49,
+          "mean": 1.608,
           "opponent_id": 8,
           "opponent_ids": [
             8
@@ -56560,7 +56560,7 @@
           "was_home": true
         },
         "17": {
-          "ceiling": 4.0,
+          "ceiling": 5.0,
           "event": 17,
           "expected_minutes": 30.679,
           "fixture_count": 1,
@@ -56569,7 +56569,7 @@
             164
           ],
           "floor": 0.0,
-          "mean": 1.386,
+          "mean": 1.634,
           "opponent_id": 9,
           "opponent_ids": [
             9
@@ -56587,7 +56587,7 @@
             178
           ],
           "floor": 0.0,
-          "mean": 1.546,
+          "mean": 1.552,
           "opponent_id": 16,
           "opponent_ids": [
             16
@@ -56605,7 +56605,7 @@
             190
           ],
           "floor": 0.0,
-          "mean": 1.514,
+          "mean": 1.412,
           "opponent_id": 11,
           "opponent_ids": [
             11
@@ -56623,7 +56623,7 @@
             200
           ],
           "floor": 0.0,
-          "mean": 1.584,
+          "mean": 1.562,
           "opponent_id": 14,
           "opponent_ids": [
             14
@@ -56947,7 +56947,7 @@
             158
           ],
           "floor": 0.0,
-          "mean": 1.088,
+          "mean": 0.976,
           "opponent_id": 15,
           "opponent_ids": [
             15
@@ -56956,7 +56956,7 @@
           "was_home": false
         },
         "17": {
-          "ceiling": 3.0,
+          "ceiling": 4.0,
           "event": 17,
           "expected_minutes": 20.651,
           "fixture_count": 1,
@@ -56965,7 +56965,7 @@
             166
           ],
           "floor": 0.0,
-          "mean": 1.07,
+          "mean": 1.202,
           "opponent_id": 14,
           "opponent_ids": [
             14
@@ -56983,7 +56983,7 @@
             176
           ],
           "floor": 0.0,
-          "mean": 1.274,
+          "mean": 1.198,
           "opponent_id": 13,
           "opponent_ids": [
             13
@@ -56992,7 +56992,7 @@
           "was_home": true
         },
         "19": {
-          "ceiling": 4.0,
+          "ceiling": 3.0,
           "event": 19,
           "expected_minutes": 20.651,
           "fixture_count": 1,
@@ -57001,7 +57001,7 @@
             190
           ],
           "floor": 0.0,
-          "mean": 1.298,
+          "mean": 1.152,
           "opponent_id": 20,
           "opponent_ids": [
             20
@@ -57019,7 +57019,7 @@
             199
           ],
           "floor": 0.0,
-          "mean": 1.262,
+          "mean": 1.202,
           "opponent_id": 18,
           "opponent_ids": [
             18
@@ -58621,7 +58621,7 @@
       "effective_ownership": null,
       "gameweeks": {
         "16": {
-          "ceiling": 1.0,
+          "ceiling": 2.0,
           "event": 16,
           "expected_minutes": 10.494,
           "fixture_count": 1,
@@ -58630,7 +58630,7 @@
             158
           ],
           "floor": 0.0,
-          "mean": 0.502,
+          "mean": 0.568,
           "opponent_id": 15,
           "opponent_ids": [
             15
@@ -58639,7 +58639,7 @@
           "was_home": false
         },
         "17": {
-          "ceiling": 2.0,
+          "ceiling": 1.0,
           "event": 17,
           "expected_minutes": 10.494,
           "fixture_count": 1,
@@ -58648,7 +58648,7 @@
             166
           ],
           "floor": 0.0,
-          "mean": 0.508,
+          "mean": 0.524,
           "opponent_id": 14,
           "opponent_ids": [
             14
@@ -58657,7 +58657,7 @@
           "was_home": true
         },
         "18": {
-          "ceiling": 1.0,
+          "ceiling": 2.0,
           "event": 18,
           "expected_minutes": 10.494,
           "fixture_count": 1,
@@ -58666,7 +58666,7 @@
             176
           ],
           "floor": 0.0,
-          "mean": 0.482,
+          "mean": 0.6,
           "opponent_id": 13,
           "opponent_ids": [
             13
@@ -58684,7 +58684,7 @@
             190
           ],
           "floor": 0.0,
-          "mean": 0.642,
+          "mean": 0.652,
           "opponent_id": 20,
           "opponent_ids": [
             20
@@ -58702,7 +58702,7 @@
             199
           ],
           "floor": 0.0,
-          "mean": 0.542,
+          "mean": 0.648,
           "opponent_id": 18,
           "opponent_ids": [
             18
@@ -59125,7 +59125,7 @@
             158
           ],
           "floor": 0.0,
-          "mean": 0.564,
+          "mean": 0.542,
           "opponent_id": 15,
           "opponent_ids": [
             15
@@ -59143,7 +59143,7 @@
             166
           ],
           "floor": 0.0,
-          "mean": 0.61,
+          "mean": 0.612,
           "opponent_id": 14,
           "opponent_ids": [
             14
@@ -59152,7 +59152,7 @@
           "was_home": true
         },
         "18": {
-          "ceiling": 1.0,
+          "ceiling": 2.0,
           "event": 18,
           "expected_minutes": 10.549,
           "fixture_count": 1,
@@ -59161,7 +59161,7 @@
             176
           ],
           "floor": 0.0,
-          "mean": 0.522,
+          "mean": 0.696,
           "opponent_id": 13,
           "opponent_ids": [
             13
@@ -59179,7 +59179,7 @@
             190
           ],
           "floor": 0.0,
-          "mean": 0.602,
+          "mean": 0.542,
           "opponent_id": 20,
           "opponent_ids": [
             20
@@ -59197,7 +59197,7 @@
             199
           ],
           "floor": 0.0,
-          "mean": 0.474,
+          "mean": 0.484,
           "opponent_id": 18,
           "opponent_ids": [
             18
@@ -59224,7 +59224,7 @@
             158
           ],
           "floor": 0.0,
-          "mean": 0.642,
+          "mean": 0.568,
           "opponent_id": 15,
           "opponent_ids": [
             15
@@ -59242,7 +59242,7 @@
             166
           ],
           "floor": 0.0,
-          "mean": 0.748,
+          "mean": 0.77,
           "opponent_id": 14,
           "opponent_ids": [
             14
@@ -59260,7 +59260,7 @@
             176
           ],
           "floor": 0.0,
-          "mean": 0.996,
+          "mean": 1.124,
           "opponent_id": 13,
           "opponent_ids": [
             13
@@ -59269,7 +59269,7 @@
           "was_home": true
         },
         "19": {
-          "ceiling": 2.0,
+          "ceiling": 3.0,
           "event": 19,
           "expected_minutes": 20.547,
           "fixture_count": 1,
@@ -59278,7 +59278,7 @@
             190
           ],
           "floor": 0.0,
-          "mean": 0.716,
+          "mean": 0.844,
           "opponent_id": 20,
           "opponent_ids": [
             20
@@ -59296,7 +59296,7 @@
             199
           ],
           "floor": 0.0,
-          "mean": 0.674,
+          "mean": 0.696,
           "opponent_id": 18,
           "opponent_ids": [
             18
@@ -59521,7 +59521,7 @@
             154
           ],
           "floor": 0.0,
-          "mean": 0.572,
+          "mean": 0.592,
           "opponent_id": 5,
           "opponent_ids": [
             5
@@ -59710,7 +59710,7 @@
       "effective_ownership": null,
       "gameweeks": {
         "16": {
-          "ceiling": 4.0,
+          "ceiling": 5.0,
           "event": 16,
           "expected_minutes": 45.034,
           "fixture_count": 1,
@@ -59719,7 +59719,7 @@
             158
           ],
           "floor": 0.0,
-          "mean": 1.762,
+          "mean": 1.788,
           "opponent_id": 15,
           "opponent_ids": [
             15
@@ -59737,7 +59737,7 @@
             166
           ],
           "floor": 0.0,
-          "mean": 1.912,
+          "mean": 1.998,
           "opponent_id": 14,
           "opponent_ids": [
             14
@@ -59746,7 +59746,7 @@
           "was_home": true
         },
         "18": {
-          "ceiling": 5.0,
+          "ceiling": 6.0,
           "event": 18,
           "expected_minutes": 45.034,
           "fixture_count": 1,
@@ -59755,7 +59755,7 @@
             176
           ],
           "floor": 0.0,
-          "mean": 2.194,
+          "mean": 2.046,
           "opponent_id": 13,
           "opponent_ids": [
             13
@@ -59773,7 +59773,7 @@
             190
           ],
           "floor": 0.0,
-          "mean": 1.78,
+          "mean": 1.904,
           "opponent_id": 20,
           "opponent_ids": [
             20
@@ -59782,7 +59782,7 @@
           "was_home": false
         },
         "20": {
-          "ceiling": 5.0,
+          "ceiling": 4.0,
           "event": 20,
           "expected_minutes": 45.034,
           "fixture_count": 1,
@@ -59791,7 +59791,7 @@
             199
           ],
           "floor": 0.0,
-          "mean": 1.934,
+          "mean": 1.93,
           "opponent_id": 18,
           "opponent_ids": [
             18
@@ -60016,7 +60016,7 @@
             158
           ],
           "floor": 0.0,
-          "mean": 0.492,
+          "mean": 0.546,
           "opponent_id": 15,
           "opponent_ids": [
             15
@@ -60034,7 +60034,7 @@
             166
           ],
           "floor": 0.0,
-          "mean": 0.534,
+          "mean": 0.566,
           "opponent_id": 14,
           "opponent_ids": [
             14
@@ -60052,7 +60052,7 @@
             176
           ],
           "floor": 0.0,
-          "mean": 0.644,
+          "mean": 0.708,
           "opponent_id": 13,
           "opponent_ids": [
             13
@@ -60070,7 +60070,7 @@
             190
           ],
           "floor": 0.0,
-          "mean": 0.632,
+          "mean": 0.566,
           "opponent_id": 20,
           "opponent_ids": [
             20
@@ -60088,7 +60088,7 @@
             199
           ],
           "floor": 0.0,
-          "mean": 0.622,
+          "mean": 0.618,
           "opponent_id": 18,
           "opponent_ids": [
             18
@@ -60106,7 +60106,7 @@
       "effective_ownership": null,
       "gameweeks": {
         "16": {
-          "ceiling": 1.0,
+          "ceiling": 2.0,
           "event": 16,
           "expected_minutes": 10.889,
           "fixture_count": 1,
@@ -60115,7 +60115,7 @@
             160
           ],
           "floor": 0.0,
-          "mean": 0.552,
+          "mean": 0.512,
           "opponent_id": 8,
           "opponent_ids": [
             8
@@ -60124,7 +60124,7 @@
           "was_home": true
         },
         "17": {
-          "ceiling": 1.0,
+          "ceiling": 2.0,
           "event": 17,
           "expected_minutes": 10.889,
           "fixture_count": 1,
@@ -60133,7 +60133,7 @@
             164
           ],
           "floor": 0.0,
-          "mean": 0.524,
+          "mean": 0.606,
           "opponent_id": 9,
           "opponent_ids": [
             9
@@ -60142,7 +60142,7 @@
           "was_home": false
         },
         "18": {
-          "ceiling": 2.0,
+          "ceiling": 1.0,
           "event": 18,
           "expected_minutes": 10.889,
           "fixture_count": 1,
@@ -60151,7 +60151,7 @@
             178
           ],
           "floor": 0.0,
-          "mean": 0.516,
+          "mean": 0.472,
           "opponent_id": 16,
           "opponent_ids": [
             16
@@ -60169,7 +60169,7 @@
             190
           ],
           "floor": 0.0,
-          "mean": 0.564,
+          "mean": 0.6,
           "opponent_id": 11,
           "opponent_ids": [
             11
@@ -60187,7 +60187,7 @@
             200
           ],
           "floor": 0.0,
-          "mean": 0.512,
+          "mean": 0.534,
           "opponent_id": 14,
           "opponent_ids": [
             14
@@ -60709,7 +60709,7 @@
             160
           ],
           "floor": 0.0,
-          "mean": 0.576,
+          "mean": 0.618,
           "opponent_id": 8,
           "opponent_ids": [
             8
@@ -60727,7 +60727,7 @@
             164
           ],
           "floor": 0.0,
-          "mean": 0.524,
+          "mean": 0.598,
           "opponent_id": 9,
           "opponent_ids": [
             9
@@ -60736,7 +60736,7 @@
           "was_home": false
         },
         "18": {
-          "ceiling": 1.0,
+          "ceiling": 2.0,
           "event": 18,
           "expected_minutes": 10.243,
           "fixture_count": 1,
@@ -60745,7 +60745,7 @@
             178
           ],
           "floor": 0.0,
-          "mean": 0.528,
+          "mean": 0.538,
           "opponent_id": 16,
           "opponent_ids": [
             16
@@ -60754,7 +60754,7 @@
           "was_home": false
         },
         "19": {
-          "ceiling": 1.0,
+          "ceiling": 2.0,
           "event": 19,
           "expected_minutes": 10.243,
           "fixture_count": 1,
@@ -60763,7 +60763,7 @@
             190
           ],
           "floor": 0.0,
-          "mean": 0.606,
+          "mean": 0.556,
           "opponent_id": 11,
           "opponent_ids": [
             11
@@ -60781,7 +60781,7 @@
             200
           ],
           "floor": 0.0,
-          "mean": 0.668,
+          "mean": 0.712,
           "opponent_id": 14,
           "opponent_ids": [
             14
@@ -62491,7 +62491,7 @@
             160
           ],
           "floor": 0.0,
-          "mean": 0.654,
+          "mean": 0.56,
           "opponent_id": 8,
           "opponent_ids": [
             8
@@ -62509,7 +62509,7 @@
             164
           ],
           "floor": 0.0,
-          "mean": 0.6,
+          "mean": 0.55,
           "opponent_id": 9,
           "opponent_ids": [
             9
@@ -62527,7 +62527,7 @@
             178
           ],
           "floor": 0.0,
-          "mean": 0.65,
+          "mean": 0.556,
           "opponent_id": 16,
           "opponent_ids": [
             16
@@ -62545,7 +62545,7 @@
             190
           ],
           "floor": 0.0,
-          "mean": 0.668,
+          "mean": 0.606,
           "opponent_id": 11,
           "opponent_ids": [
             11
@@ -62554,7 +62554,7 @@
           "was_home": true
         },
         "20": {
-          "ceiling": 2.0,
+          "ceiling": 1.0,
           "event": 20,
           "expected_minutes": 12.794,
           "fixture_count": 1,
@@ -62563,7 +62563,7 @@
             200
           ],
           "floor": 0.0,
-          "mean": 0.608,
+          "mean": 0.452,
           "opponent_id": 14,
           "opponent_ids": [
             14
@@ -63283,7 +63283,7 @@
             160
           ],
           "floor": 0.0,
-          "mean": 0.21,
+          "mean": 0.284,
           "opponent_id": 8,
           "opponent_ids": [
             8
@@ -63301,7 +63301,7 @@
             164
           ],
           "floor": 0.0,
-          "mean": 0.278,
+          "mean": 0.23,
           "opponent_id": 9,
           "opponent_ids": [
             9
@@ -63319,7 +63319,7 @@
             178
           ],
           "floor": 0.0,
-          "mean": 0.204,
+          "mean": 0.242,
           "opponent_id": 16,
           "opponent_ids": [
             16
@@ -63337,7 +63337,7 @@
             190
           ],
           "floor": 0.0,
-          "mean": 0.378,
+          "mean": 0.328,
           "opponent_id": 11,
           "opponent_ids": [
             11
@@ -63355,7 +63355,7 @@
             200
           ],
           "floor": 0.0,
-          "mean": 0.216,
+          "mean": 0.286,
           "opponent_id": 14,
           "opponent_ids": [
             14
@@ -63472,7 +63472,7 @@
       "effective_ownership": null,
       "gameweeks": {
         "16": {
-          "ceiling": 0.0,
+          "ceiling": 1.0,
           "event": 16,
           "expected_minutes": 5.915,
           "fixture_count": 1,
@@ -63481,7 +63481,7 @@
             160
           ],
           "floor": 0.0,
-          "mean": 0.312,
+          "mean": 0.324,
           "opponent_id": 8,
           "opponent_ids": [
             8
@@ -63499,7 +63499,7 @@
             164
           ],
           "floor": 0.0,
-          "mean": 0.29,
+          "mean": 0.268,
           "opponent_id": 9,
           "opponent_ids": [
             9
@@ -63508,7 +63508,7 @@
           "was_home": false
         },
         "18": {
-          "ceiling": 0.0,
+          "ceiling": 1.0,
           "event": 18,
           "expected_minutes": 5.915,
           "fixture_count": 1,
@@ -63517,7 +63517,7 @@
             178
           ],
           "floor": 0.0,
-          "mean": 0.208,
+          "mean": 0.336,
           "opponent_id": 16,
           "opponent_ids": [
             16
@@ -63535,7 +63535,7 @@
             190
           ],
           "floor": 0.0,
-          "mean": 0.29,
+          "mean": 0.406,
           "opponent_id": 11,
           "opponent_ids": [
             11
@@ -63553,7 +63553,7 @@
             200
           ],
           "floor": 0.0,
-          "mean": 0.32,
+          "mean": 0.244,
           "opponent_id": 14,
           "opponent_ids": [
             14
@@ -64174,7 +64174,7 @@
             151
           ],
           "floor": 0.0,
-          "mean": 0.306,
+          "mean": 0.34,
           "opponent_id": 1,
           "opponent_ids": [
             1
@@ -64183,7 +64183,7 @@
           "was_home": false
         },
         "17": {
-          "ceiling": 1.0,
+          "ceiling": 2.0,
           "event": 17,
           "expected_minutes": 10.488,
           "fixture_count": 1,
@@ -64192,7 +64192,7 @@
             168
           ],
           "floor": 0.0,
-          "mean": 0.372,
+          "mean": 0.446,
           "opponent_id": 18,
           "opponent_ids": [
             18
@@ -64210,7 +64210,7 @@
             178
           ],
           "floor": 0.0,
-          "mean": 0.522,
+          "mean": 0.374,
           "opponent_id": 20,
           "opponent_ids": [
             20
@@ -64228,7 +64228,7 @@
             184
           ],
           "floor": 0.0,
-          "mean": 0.364,
+          "mean": 0.48,
           "opponent_id": 5,
           "opponent_ids": [
             5
@@ -64246,7 +64246,7 @@
             198
           ],
           "floor": 0.0,
-          "mean": 0.526,
+          "mean": 0.466,
           "opponent_id": 17,
           "opponent_ids": [
             17
